@@ -36,6 +36,27 @@ CPV_PREFIXES = {
 }
 
 
+# Independently confirmed publication-level correction from NHS Grampian.
+# Keep the replacement (106307-2026, ocds-h6vhtk-07b7d2) untouched.
+KNOWN_DISCONTINUED = {
+    '106281-2026', 'ocds-h6vhtk-07b7b3',
+}
+# Source: https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568388
+TERMINAL_STATUSES = {'cancelled', 'unsuccessful', 'complete', 'withdrawn'}
+TERMINAL_TAGS = {'tenderCancellation', 'cancellation'}
+
+
+def release_is_closed(release: dict) -> bool:
+    tender = release.get('tender') or {}
+    tags = release.get('tag') or []
+    return (any(tag in tags for tag in TERMINAL_TAGS)
+            or tender.get('status') in TERMINAL_STATUSES)
+
+
+def known_discontinued(record: dict) -> bool:
+    return any(record.get(field) in KNOWN_DISCONTINUED for field in ('id', 'ocid'))
+
+
 def utcstamp(d: dt.datetime) -> str:
     return d.strftime('%Y-%m-%dT%H:%M:%S')
 
@@ -137,7 +158,7 @@ def normalize(r: dict) -> dict | None:
     if not isinstance(tags,list) or not any(t in tags for t in ('tender','tenderUpdate')):return None
     if any(t in tags for t in ('tenderCancellation','cancellation','award','contract','planning')):return None
     t=r.get('tender') or {}
-    if t.get('status') in ('cancelled','unsuccessful','complete','withdrawn'):return None
+    if release_is_closed(r) or known_discontinued(r):return None
     title=text_clean(t.get('title'),180)
     if not title:return None
     cats=categories(r)
@@ -167,7 +188,8 @@ def collect_days(days: int) -> list[dict]:
     since=NOW-dt.timedelta(days=days)
     start=utcstamp(since)
     end=utcstamp(NOW)
-    query=urlencode({'updatedFrom':start,'updatedTo':end,'limit':100,'stages':'tender'})
+    # Do not limit the API to the tender stage: terminal updates can be reported elsewhere.
+    query=urlencode({'updatedFrom':start,'updatedTo':end,'limit':100})
     url=BASE+'?'+query
     rows=[]
     seen_pages=set()
@@ -188,6 +210,44 @@ def collect_days(days: int) -> list[dict]:
     return rows
 
 
+def reconcile(original: dict, raw: list[dict]) -> tuple[dict, int, int]:
+    records = {}
+    removed = 0
+    cutoff = NOW - dt.timedelta(days=95)
+    for d in original.get('tenders', []):
+        if known_discontinued(d):
+            removed += 1
+            continue
+        try:
+            deadline = iso_date(d.get('deadline'))
+            published = iso_date(d.get('published'))
+            if ((not deadline or dt.datetime.fromisoformat(deadline) > NOW)
+                    and (not published or dt.datetime.fromisoformat(published) > cutoff)):
+                records[d.get('ocid') or d['id']] = d
+        except (KeyError, ValueError, TypeError):
+            continue
+
+    count = 0
+    # Prefer a terminal event over a rival update with exactly the same timestamp.
+    for release in sorted(raw, key=lambda r: (iso_date(r.get('date')) or '', release_is_closed(r))):
+        key = text_clean(release.get('ocid') or release.get('id'), 120)
+        if not key or known_discontinued(release):
+            continue
+        date = iso_date(release.get('date'))
+        current = records.get(key)
+        current_date = iso_date(current.get('published')) if current else None
+        if date and current_date and date < current_date:
+            continue
+        if release_is_closed(release):
+            removed += records.pop(key, None) is not None
+            continue
+        d = normalize(release)
+        if d:
+            records[key] = d
+            count += 1
+    return records, count, removed
+
+
 def main():
     original={'tenders':[]}
     try:original=json.loads(DATA.read_text(encoding='utf-8'))
@@ -195,28 +255,9 @@ def main():
     days=21 if not original.get('updated_at') else 3
     # Refuse to overwrite last good data after an API error.
     raw=collect_days(days)
-    records={}
-    cutoff=NOW-dt.timedelta(days=95)
-    for d in original.get('tenders',[]):
-        try:
-            if (not d.get('deadline') or dt.datetime.fromisoformat(d['deadline'].replace('Z','+00:00'))>NOW) and (not d.get('published') or dt.datetime.fromisoformat(d['published'].replace('Z','+00:00'))>cutoff):
-                records[d.get('ocid') or d['id']]=d
-        except (KeyError,ValueError,TypeError):continue
-    count=0
-    for release in sorted(raw, key=lambda r: iso_date(r.get('date')) or ''):
-        key = text_clean(release.get('ocid') or release.get('id'), 120)
-        tender = release.get('tender') or {}
-        tags = release.get('tag') or []
-        if ('tenderCancellation' in tags or 'cancellation' in tags
-            or tender.get('status') in ('cancelled', 'unsuccessful', 'complete', 'withdrawn')):
-            records.pop(key, None)
-            continue
-        d=normalize(release)
-        if d:
-            records[d.get('ocid') or d['id']]=d
-            count+=1
-    # Guard against publish of an empty feed caused by an unexpected API schema.
-    if raw and not count and not records:
+    records, count, removed = reconcile(original, raw)
+    # A terminal event can legitimately leave zero listings.
+    if raw and not count and not records and not removed:
         raise RuntimeError('API returned releases, but no valid matching notices: refusing empty overwrite')
     result=sorted(records.values(),key=lambda d:d.get('published') or '',reverse=True)[:500]
     out={'updated_at':NOW.isoformat().replace('+00:00','Z'),'source':BASE,'tenders':result,'info':{'matched_in_latest_sync':count,'raw_releases_checked':len(raw),'lookback_days':days,'note':'Only verified official notices; source documents determine eligibility.'}}
