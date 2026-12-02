@@ -10,7 +10,7 @@
       "buyer": "University Of Edinburgh",
       "published": "2026-11-26T11:20:14Z",
       "deadline": "2027-01-06T12:00:00Z",
-      "value": 280000.0,
+      "value": 280000,
       "region": "UKM75",
       "tags": [
         "marketing"
@@ -28,7 +28,7 @@
       "buyer": "Aberdeen City Council",
       "published": "2026-11-20T17:04:36Z",
       "deadline": "2027-01-15T12:00:00Z",
-      "value": 6100000.0,
+      "value": 6100000,
       "region": "UKM50",
       "tags": [
         "marketing"
@@ -71,7 +71,7 @@
       "buyer": "Glasgow City Council",
       "published": "2026-11-13T16:52:40Z",
       "deadline": "2026-12-15T12:00:00Z",
-      "value": 3800000.0,
+      "value": 3800000,
       "region": "UKM82",
       "tags": [
         "web",
@@ -132,29 +132,6 @@
         "72514000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/106307-2026"
-    },
-    {
-      "id": "106281-2026",
-      "ocid": "ocds-h6vhtk-07b7b3",
-      "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-      "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-      "buyer": "NHS Grampian",
-      "published": "2026-11-09T14:23:27Z",
-      "deadline": "2026-12-09T12:00:00Z",
-      "value": null,
-      "region": "UKM50",
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "48420000",
-        "48421000",
-        "72000000",
-        "72212420",
-        "72212421",
-        "72514000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/106281-2026"
     }
   ],
   "info": {
