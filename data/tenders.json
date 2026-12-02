@@ -1,7 +1,254 @@
 {
-  "updated_at": "2026-12-02T02:55:58.189137Z",
+  "updated_at": "2026-12-02T22:59:13.607159Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "114381-2026",
+      "ocid": "ocds-h6vhtk-07c99a",
+      "title": "ID 6885653 - DFE - TOURISM NI - PROVISION OF PHOTOGRAPHY AND VIDEOGRAPHY SERVICES",
+      "description": "Tourism NI wishes to establish a contract for the provision of Photography and Videography Services to support its media, marketing and communications activity. Suppliers should refer to the Specification Schedule for full detail on the requirements of this contract.",
+      "buyer": "Tourism NI",
+      "published": "2026-12-02T17:47:11Z",
+      "deadline": "2027-01-06T15:00:00Z",
+      "value": 133333.33,
+      "region": null,
+      "tags": [
+        "video"
+      ],
+      "cpv": [
+        "22315000",
+        "79960000",
+        "79961000",
+        "79961100",
+        "79961350"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114381-2026"
+    },
+    {
+      "id": "114331-2026",
+      "ocid": "ocds-h6vhtk-078576",
+      "title": "The Disposal, Recycling and Auctioning of Non-Police Vehicles for West Yorkshire Police and Humberside Police",
+      "description": "The scrapping, recycling and sale of abandoned, seized, collision damaged, burnt out and crime related non-police vehicles and associated items for both West Yorkshire Police (Lot 1) and Humberside Police (Lot 2) who are collaborating on this procurement with the intention of awarding their own individual contracts. The estimated annual volumes of auction vehicles are: - 1,963 for WYP (Lot 1) - 489 for HP (Lot 2) The estimated annual volumes of scrapped vehicles are: - 5,217 for WYP (Lot 1) - 1,776 for HP (Lot 2)",
+      "buyer": "West Yorkshire Combined Authority",
+      "published": "2026-12-02T16:30:31Z",
+      "deadline": "2027-01-07T14:00:00Z",
+      "value": null,
+      "region": "UKE4, UKE12",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "34300000",
+        "50190000",
+        "79342400"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114331-2026"
+    },
+    {
+      "id": "114179-2026",
+      "ocid": "ocds-h6vhtk-07c92d",
+      "title": "Lowestoft Town Hall Website Design and Development",
+      "description": "Lowestoft Town Council seeks to appoint an experienced website designer and developer to produce an engaging, accessible and easy-to-maintain website for Lowestoft Town Hall. The appointed developer will work with the Town Hall Manager and the Town Clerk. Alignment with branding and client sign-off: all design and development must align with the Lowestoft Town Hall branding documentation, together with The National Lottery Heritage Fund acknowledgement requirements. The website design, content structure and final build must be approved in writing by the client before development proceeds to the next stage and before launch. The ideal individual or organisation will have the following experience: • Working with heritage sites, museums, visitor attractions or venues. • Working with community groups and volunteers. • Building websites that meet current accessibility standards (WCAG 2.2 AA).",
+      "buyer": "Lowestoft Town Council",
+      "published": "2026-12-02T14:27:46Z",
+      "deadline": "2027-01-04T23:59:59Z",
+      "value": 20000.0,
+      "region": "UK",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72413000",
+        "72415000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26742"
+    },
+    {
+      "id": "113965-2026",
+      "ocid": "ocds-h6vhtk-05553f",
+      "title": "ID 6575748 - DFE – OITFET - Provision, Implementation, and Support of a Case Management System, Customer Portal and Integration with a Public Register",
+      "description": "Department for Economy (DfE), Office of the Industrial Tribunals and Fair Employment Tribunal (OITFET), have a requirement for the provision, implementation, and support of a Case Management System, Customer Portal and integration with their Public Register. Suppliers should refer to Schedule 2 - Specification for full details relating to the deliverables and requirements of this contract.",
+      "buyer": "Department for the Economy",
+      "published": "2026-12-02T10:43:36Z",
+      "deadline": "2026-12-11T15:00:00Z",
+      "value": 3506954.0,
+      "region": "UKN",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72000000",
+        "72200000",
+        "72230000",
+        "72250000",
+        "72252000",
+        "72260000",
+        "72261000",
+        "72262000",
+        "72263000",
+        "72268000",
+        "72300000",
+        "72310000",
+        "72317000",
+        "72320000",
+        "72322000",
+        "72330000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113965-2026"
+    },
+    {
+      "id": "113961-2026",
+      "ocid": "ocds-h6vhtk-07c8a8",
+      "title": "Invest Manchester ITT Market Focussed Business Development - Industrial Strategy Zone Project",
+      "description": "Invest Manchester would like to commission a provider of pro-active strategic business development to generate Advanced Manufacturing/Advanced Materials/Defence Manufacturing Foreign Direct Investment (FDI) projects. The appointed contractor must deliver a specialist market-focussed business development function. The sectors to be targeted are to be aligned to the Greater Manchester (GM) Industrial Strategy Zone and the purpose is the attraction of high-value businesses and investment into GM to create new jobs, increase innovation, and add value to the GM ecosystem. Invest Manchester (the operating name of Manchester Investment Development Agency Service Limited (or MIDAS)) are seeking to appoint a provider of pro-active strategic business development to generate Foreign Direct Investment (FDI) projects in each of two key European markets: France and the Nordics. It would be desirable i",
+      "buyer": "Manchester Investment & Development Agency Service Limited",
+      "published": "2026-12-02T10:39:34Z",
+      "deadline": "2027-01-07T16:00:00Z",
+      "value": null,
+      "region": null,
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79311400",
+        "79411000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113961-2026"
+    },
+    {
+      "id": "113789-2026",
+      "ocid": "ocds-h6vhtk-07c843",
+      "title": "TENDER FOR A FRAMEWORK FOR BID WRITING SERVICES FOR STRATEGIC CAPITAL PROJECTS REF: 2627 TNDR CP 002",
+      "description": "Fermanagh and Omagh District Council invite tenders from suitably qualified Service Providers to establish a Framework for the Provision of Bid Writing Services for Strategic Capital Projects . The Framework shall consist of a max of no more than 8 Service Providers (Maximum plus ties) with the capability of developing and scripting high quality project bid submissions, economic appraisals, business cases, PPEs, feasibility studies, research and review",
+      "buyer": "Fermanagh and Omagh District Council",
+      "published": "2026-12-01T16:42:41Z",
+      "deadline": "2027-01-14T12:00:00Z",
+      "value": 150000.0,
+      "region": "UKN0G",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "66171000",
+        "71241000",
+        "72221000",
+        "79000000",
+        "79300000",
+        "79311400",
+        "79410000",
+        "79411100",
+        "79412000",
+        "79419000",
+        "79900000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113789-2026"
+    },
+    {
+      "id": "113750-2026",
+      "ocid": "ocds-h6vhtk-078f1c",
+      "title": "Implementing and Testing a Single Unique Identifier for Children within school MIS – Alpha",
+      "description": "The Department for Education is undertaking a competitive procurement to appoint up to two school Management Information System (MIS) suppliers to participate in the Alpha phase of the Single Unique Identifier programme. The Alpha will test the integration of participating suppliers’ MIS platforms with the Department for Education-hosted Get an Identifier service. This will enable authorised access to retrieve NHS numbers and GP details obtained through NHS England’s Personal Demographics Service. Each supplier will be expected to support the recruitment and participation of its existing school customers, with up to 10 schools participating across the Alpha. Suppliers will work with selected schools to plan, develop, implement, onboard, test and support the required capability within live school MIS environments. The required services are expected to include: designing and developing the",
+      "buyer": "Department for Education",
+      "published": "2026-12-01T16:03:39Z",
+      "deadline": "2027-01-08T16:30:00Z",
+      "value": 300000.0,
+      "region": null,
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72262000",
+        "72263000",
+        "72265000",
+        "72266000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113750-2026"
+    },
+    {
+      "id": "113720-2026",
+      "ocid": "ocds-h6vhtk-07c816",
+      "title": "227/070 ESS Innovate Impact study",
+      "description": "City St. George’s university, on behalf of the ESS ERIC HQ, is seeking to commission a comparative study to assess the policy and practice impact of the European Social Survey (ESS). This will be assessing the impact of the ESS on policy-making, institutions, professional practitioners, and other groups outside academia in the 31 Member and Observer countries of ESS ERIC. For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-London:-Social-research-services./37YEGQMA66 To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/37YEGQMA66",
+      "buyer": "City St. George's University of London",
+      "published": "2026-12-01T15:37:14Z",
+      "deadline": "2027-01-06T12:00:00Z",
+      "value": null,
+      "region": "UKI",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79315000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113720-2026"
+    },
+    {
+      "id": "113643-2026",
+      "ocid": "ocds-h6vhtk-07c7e7",
+      "title": "AI Growth Zone Programme (3): Delivery for Ecosystem Profile and Coordination",
+      "description": "The North East MSA seeks a lead organisation to develop, coordinate and strengthen the North East AI Growth Zone ecosystem across the North East MSA region. The programme will build a clear and compelling profile for the North East AI Growth Zone, improve coordination between organisations and initiatives, strengthen connections across the ecosystem, and make it easier for businesses, investors, researchers, residents and other stakeholders to navigate and engage with the opportunities, capabilities and support available across the region. Delivery will combine ecosystem intelligence and mapping, active coordination and convening, communications and profile-raising, and an accessible digital front door, alongside targeted activity responding to emerging opportunities and gaps within the ecosystem. The intended result is a more connected, visible and effective AI ecosystem that amplifies ",
+      "buyer": "North East Combined Authority",
+      "published": "2026-12-01T14:36:20Z",
+      "deadline": "2027-01-15T17:00:00Z",
+      "value": 1000000.0,
+      "region": "UKC14, UKC2",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "73220000",
+        "79416000",
+        "79421000",
+        "79952000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113643-2026"
+    },
+    {
+      "id": "113434-2026",
+      "ocid": "ocds-h6vhtk-07c792",
+      "title": "ID 6539628 Invest Northern Ireland Customer Relation Management (CRM) System",
+      "description": "As Northern Ireland’s regional business development agency, Invest NI's role is to grow the local economy. We do this by helping new and existing businesses to compete internationally, and by attracting new investment to Northern Ireland. We are part of the Department for the Economy and provide strong government support for business by effectively delivering the Government’s economic development strategies. Invest NI is entering a pivotal stage in its digital transformation journey, underpinned by the ambitions set out in the Invest NI Digital Strategy 2025-2028. As part of this strategy, Invest NI seeks to replace its existing Customer Relationship Management (CRM) System with a modern, scalable, and innovative solution. Our CRM is central to delivering streamlined, efficient, and transparent end-to-end digital services for clients and stakeholders, while supporting business model inno",
+      "buyer": "Invest Northern Ireland",
+      "published": "2026-12-01T11:27:03Z",
+      "deadline": "2027-01-18T15:00:00Z",
+      "value": 19000000.0,
+      "region": "UKN",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48000000",
+        "48311000",
+        "48311100",
+        "48422000",
+        "48517000",
+        "72000000",
+        "72200000",
+        "72212311",
+        "72300000",
+        "72416000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/113434-2026"
+    },
+    {
+      "id": "113170-2026",
+      "ocid": "ocds-h6vhtk-07b794",
+      "title": "Digital development partner and content management system platform implementation",
+      "description": "UK Sport is seeking to appoint a supplier to provide website development services and a headless Software as a Service (SaaS) content management platform. The successful supplier will work with UK Sport to design, develop, implement and support its website and associated digital services, providing a modern, accessible, secure and user-focused solution. The requirement includes the provision and ongoing support of the headless CMS platform, alongside the technical development and associated services required to deliver and maintain the website. Further information on the scope of the requirement, deliverables and evaluation process is provided within the Invitation to Tender document.",
+      "buyer": "THE UNITED KINGDOM SPORTS COUNCIL",
+      "published": "2026-11-30T15:34:47Z",
+      "deadline": "2026-12-11T15:00:00Z",
+      "value": 258333.0,
+      "region": "UK",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72413000",
+        "72415000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-25437"
+    },
     {
       "id": "112039-2026",
       "ocid": "ocds-h6vhtk-07c479",
@@ -135,8 +382,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 0,
-    "raw_releases_checked": 10,
+    "matched_in_latest_sync": 12,
+    "raw_releases_checked": 1559,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
