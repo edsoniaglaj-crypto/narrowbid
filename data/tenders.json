@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-03T07:43:40.868609Z",
+  "updated_at": "2026-12-04T14:59:21.916049Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "115206-2026",
+      "ocid": "ocds-h6vhtk-07cb61",
+      "title": "SOL30446 SOL Fostering Marketing Campaign 2027",
+      "description": "Solihull Council require a large-scale marketing campaign, across both digital and out of home platforms. We have an existing brand and design assets which can be used for this campaign, however some design work will need to be included to create ads for channels not used previously, and for new versions of our existing ad sizes.",
+      "buyer": "Solihull Metropolitan Borough Council",
+      "published": "2026-12-04T14:31:35Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 30000.0,
+      "region": "UKG32",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000",
+        "79341400",
+        "79342000",
+        "79342200"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115206-2026"
+    },
+    {
+      "id": "114871-2026",
+      "ocid": "ocds-h6vhtk-07caa7",
+      "title": "Microsoft 365 Multi-Tenant Configuration Platform",
+      "description": "You have been invited to bid for the supply of a Microsoft 365 multi-tenant configuration platform for IDT Services, Telford & Wrekin Council. The platform will support consistent, secure and auditable configuration across multiple school Microsoft 365 tenants from a single portal.",
+      "buyer": "Borough of Telford & Wrekin",
+      "published": "2026-12-03T16:54:15Z",
+      "deadline": "2026-12-18T12:00:00Z",
+      "value": 30000.0,
+      "region": null,
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72212517"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114871-2026"
+    },
+    {
+      "id": "114845-2026",
+      "ocid": "ocds-h6vhtk-07b982",
+      "title": "ITT - Historic England’s work with young people: youth-sector research and Young Advisers evaluation - UID 399",
+      "description": "Historic England is commissioning consultancy research to identify its enabling role within the youth sector and evaluate the Young Advisers programme. The findings will inform strategic choices, partnerships and practical next steps for its work with young people. Full details can be found in the ITT.",
+      "buyer": "Historic England",
+      "published": "2026-12-03T16:31:04Z",
+      "deadline": "2026-12-11T09:30:00Z",
+      "value": 45000.0,
+      "region": null,
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "73210000",
+        "79315000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114845-2026"
+    },
+    {
+      "id": "114838-2026",
+      "ocid": "ocds-h6vhtk-0778b7",
+      "title": "PHS01627 Storage, Collation & Distribution of PHS Marketing Materials",
+      "description": "Public Health Scotland is seeking to put in place a contract for the provision of a storage, collation and distribution service for all of The Authority’s public health campaigns and publications which can range from order fulfilment of stock publications to specific campaigns",
+      "buyer": "Public Health Scotland",
+      "published": "2026-12-03T16:21:09Z",
+      "deadline": "2027-01-14T12:00:00Z",
+      "value": 1000000.0,
+      "region": "UKM",
+      "tags": [
+        "marketing",
+        "design"
+      ],
+      "cpv": [
+        "63120000",
+        "79824000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114838-2026"
+    },
+    {
+      "id": "114665-2026",
+      "ocid": "ocds-h6vhtk-07c792",
+      "title": "ID 6539628 Invest Northern Ireland Customer Relation Management (CRM) System",
+      "description": "As Northern Ireland’s regional business development agency, Invest NI's role is to grow the local economy. We do this by helping new and existing businesses to compete internationally, and by attracting new investment to Northern Ireland. We are part of the Department for the Economy and provide strong government support for business by effectively delivering the Government’s economic development strategies. Invest NI is entering a pivotal stage in its digital transformation journey, underpinned by the ambitions set out in the Invest NI Digital Strategy 2025-2028. As part of this strategy, Invest NI seeks to replace its existing Customer Relationship Management (CRM) System with a modern, scalable, and innovative solution. Our CRM is central to delivering streamlined, efficient, and transparent end-to-end digital services for clients and stakeholders, while supporting business model inno",
+      "buyer": "Invest Northern Ireland",
+      "published": "2026-12-03T13:46:50Z",
+      "deadline": "2027-01-18T15:00:00Z",
+      "value": 19000000.0,
+      "region": "UKN",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48000000",
+        "48311000",
+        "48311100",
+        "48422000",
+        "48517000",
+        "72000000",
+        "72200000",
+        "72212311",
+        "72300000",
+        "72416000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114665-2026"
+    },
+    {
+      "id": "114503-2026",
+      "ocid": "ocds-h6vhtk-06b037",
+      "title": "Pharmaceutical Margin Survey",
+      "description": "This is a Tender for the provision of a secure collection, handling and transportation service including secure sorting, cataloguing, photocopying and Secure destruction of Records from Sampled Pharmacies from across Northern Ireland for Business Services Organisation (BSO) and Strategic Planning and Performance Group (SPPG)",
+      "buyer": "Regional Business Services Organisation",
+      "published": "2026-12-03T10:48:38Z",
+      "deadline": "2027-01-07T15:30:00Z",
+      "value": 318825.0,
+      "region": "UKN",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "60100000",
+        "79311000",
+        "79500000",
+        "79996100"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/114503-2026"
+    },
     {
       "id": "114381-2026",
       "ocid": "ocds-h6vhtk-07c99a",
@@ -204,33 +330,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/113643-2026"
     },
     {
-      "id": "113434-2026",
-      "ocid": "ocds-h6vhtk-07c792",
-      "title": "ID 6539628 Invest Northern Ireland Customer Relation Management (CRM) System",
-      "description": "As Northern Ireland’s regional business development agency, Invest NI's role is to grow the local economy. We do this by helping new and existing businesses to compete internationally, and by attracting new investment to Northern Ireland. We are part of the Department for the Economy and provide strong government support for business by effectively delivering the Government’s economic development strategies. Invest NI is entering a pivotal stage in its digital transformation journey, underpinned by the ambitions set out in the Invest NI Digital Strategy 2025-2028. As part of this strategy, Invest NI seeks to replace its existing Customer Relationship Management (CRM) System with a modern, scalable, and innovative solution. Our CRM is central to delivering streamlined, efficient, and transparent end-to-end digital services for clients and stakeholders, while supporting business model inno",
-      "buyer": "Invest Northern Ireland",
-      "published": "2026-12-01T11:27:03Z",
-      "deadline": "2027-01-18T15:00:00Z",
-      "value": 19000000.0,
-      "region": "UKN",
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "48000000",
-        "48311000",
-        "48311100",
-        "48422000",
-        "48517000",
-        "72000000",
-        "72200000",
-        "72212311",
-        "72300000",
-        "72416000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/113434-2026"
-    },
-    {
       "id": "113170-2026",
       "ocid": "ocds-h6vhtk-07b794",
       "title": "Digital development partner and content management system platform implementation",
@@ -382,8 +481,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 11,
-    "raw_releases_checked": 1565,
+    "matched_in_latest_sync": 14,
+    "raw_releases_checked": 1573,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
