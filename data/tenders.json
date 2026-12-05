@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-04T14:59:21.916049Z",
+  "updated_at": "2026-12-05T15:44:54.267395Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "115343-2026",
+      "ocid": "ocds-h6vhtk-07cbad",
+      "title": "Design, Print and Postage Garden Waste Permits, Including Associated Software Package",
+      "description": "This contract is for the design, printing, packing and posting of self-adhesive green waste permits as per our specification. The suppliers also needs to integrate with Whitespace our in-cab software supplier and our CMS, when a customer subscribes using our CMS.",
+      "buyer": "Dudley Metropolitan Borough Council",
+      "published": "2026-12-04T17:35:05Z",
+      "deadline": "2027-01-05T13:00:00Z",
+      "value": 84170.0,
+      "region": null,
+      "tags": [
+        "design"
+      ],
+      "cpv": [
+        "79810000",
+        "79823000",
+        "79824000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115343-2026"
+    },
+    {
+      "id": "115251-2026",
+      "ocid": "ocds-h6vhtk-067830",
+      "title": "Commercial Advertising, Sponsorship and Income Generation Delivery Partner",
+      "description": "West Northamptonshire Council is seeking to appoint an experienced commercial advertising, sponsorship and income generation consultant or Delivery Partner to support the Council in developing, procuring and implementing new income-generating opportunities from its assets, communications channels, services, programmes and public realm. The Council requires a specialist Commercial Advertising, Sponsorship and Income Generation Partner to provide expert commercial advice, market intelligence, business case development, procurement support and implementation advice to maximise sustainable income from Council assets and activities. The appointed partner will provide specialist expertise and delivery support to Council officers but will not act as the programme owner, decision-maker or contracting authority. The Council will retain responsibility for governance, procurement decisions, approva",
+      "buyer": "West Northamptonshire Council",
+      "published": "2026-12-04T15:05:25Z",
+      "deadline": "2027-01-08T18:00:00Z",
+      "value": null,
+      "region": null,
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115251-2026"
+    },
+    {
+      "id": "115244-2026",
+      "ocid": "ocds-h6vhtk-07b7b7",
+      "title": "Careers Management and Employability Platform",
+      "description": "York St John University (YSJ) is preparing to procure a Careers Management and Employability Platform to support student employability, careers engagement, employer interaction, placement administration, work-related experiential learning and graduate outcomes. The University is exploring a range of potential delivery models and is seeking market engagement to inform the development of a future procurement. Potential approaches may include specialist careers management platforms, Microsoft/Dataverse-based solutions delivered by implementation partners, or hybrid approaches which combine specialist platform capability with wider institutional systems and services. The University has not predetermined the technical solution and is seeking market insight to better understand current market capability, delivery approaches and innovation. The future solution is expected to provide a unified e",
+      "buyer": "York St John University",
+      "published": "2026-12-04T15:01:00Z",
+      "deadline": "2027-01-15T12:00:00Z",
+      "value": null,
+      "region": "UKE21",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48000000",
+        "72212190",
+        "72222300",
+        "72263000",
+        "72267100"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115244-2026"
+    },
     {
       "id": "115206-2026",
       "ocid": "ocds-h6vhtk-07cb61",
@@ -481,8 +541,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 14,
-    "raw_releases_checked": 1573,
+    "matched_in_latest_sync": 12,
+    "raw_releases_checked": 1091,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
