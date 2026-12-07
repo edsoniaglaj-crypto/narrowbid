@@ -1,7 +1,122 @@
 {
-  "updated_at": "2026-12-06T15:46:53.192337Z",
+  "updated_at": "2026-12-07T19:51:59.687583Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "115816-2026",
+      "ocid": "ocds-h6vhtk-07ccc1",
+      "title": "Western Range Social Value Consultant",
+      "description": "The British Museum is seeking to appoint a specialist Social Value Consultant to develop, implement, measure and demonstrate the social, economic, environmental and cultural benefits arising from the Western Range Programme. Working closely with the project team and key stakeholders, the Consultant will establish an evidence-based Social Value Strategy and Framework that supports design development, planning, procurement, construction and future operation of the redevelopment. The commission goes beyond traditional construction-focused social value, requiring the Consultant to identify how the project can enhance and amplify the Museum's existing public benefit role while creating additional measurable outcomes for local communities, visitors, businesses and future generations. The Consultant will develop a bespoke, deliverable action plan informed by stakeholder engagement and local pri",
+      "buyer": "British Museum",
+      "published": "2026-12-07T17:01:56Z",
+      "deadline": "2027-01-20T15:00:00Z",
+      "value": 200000.0,
+      "region": "UKI",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "71410000",
+        "71530000",
+        "79315000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115816-2026"
+    },
+    {
+      "id": "115752-2026",
+      "ocid": "ocds-h6vhtk-078f1c",
+      "title": "Implementing and Testing a Single Unique Identifier for Children within school MIS – Alpha",
+      "description": "The Department for Education is undertaking a competitive procurement to appoint up to two school Management Information System (MIS) suppliers to participate in the Alpha phase of the Single Unique Identifier programme. The Alpha will test the integration of participating suppliers’ MIS platforms with the Department for Education-hosted Get an Identifier service. This will enable authorised access to retrieve NHS numbers and GP details obtained through NHS England’s Personal Demographics Service. Each supplier will be expected to support the recruitment and participation of its existing school customers, with up to 10 schools participating across the Alpha. Suppliers will work with selected schools to plan, develop, implement, onboard, test and support the required capability within live school MIS environments. The required services are expected to include: designing and developing the",
+      "buyer": "Department for Education",
+      "published": "2026-12-07T15:49:15Z",
+      "deadline": "2027-01-12T16:30:00Z",
+      "value": 300000.0,
+      "region": null,
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72262000",
+        "72263000",
+        "72265000",
+        "72266000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115752-2026"
+    },
+    {
+      "id": "115703-2026",
+      "ocid": "ocds-h6vhtk-07cc7b",
+      "title": "Quality Meat Scotland - Provision of Integrated Marketing Services",
+      "description": "QMS seeks to appoint an integrated marketing agency to provide a variety of services to ensure the best possible outcome for our three industry brands: Scotch Beef GI, Scotch Lamb GI and Prime Scottish Pork.",
+      "buyer": "Quality Meat Scotland",
+      "published": "2026-12-07T14:58:14Z",
+      "deadline": "2027-01-18T12:00:00Z",
+      "value": 1750000.0,
+      "region": "UKM75",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115703-2026"
+    },
+    {
+      "id": "115668-2026",
+      "ocid": "ocds-h6vhtk-064eb2",
+      "title": "Digital Out of Home Advertising Solutions",
+      "description": "The Council is tendering a contract for the Supply, Installation, Maintenance and Income Generation of Advertising on Land Owned by the Council in Wokingham Borough. The full scope of requirements are outlined in the specification at Schedule 4. Lot One - Digital Six-Sheet Advertising and Lot Two - Large-Format Roadside Advertising. The Council may award both Lots to the same Contractor or award each Lot to a different contractor. Where the Lots are awarded to different contractors, a separate contract will be provided for each Lot and each contractor's rights and obligations will be limited to the Lot awarded to it.",
+      "buyer": "Wokingham Borough Council",
+      "published": "2026-12-07T14:30:24Z",
+      "deadline": "2027-01-15T17:00:00Z",
+      "value": 1000000.0,
+      "region": "UKJ11",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79000000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115668-2026"
+    },
+    {
+      "id": "115607-2026",
+      "ocid": "ocds-h6vhtk-07cc48",
+      "title": "5175.PS.LWM – Public Affairs and Media Agency services",
+      "description": "The University of Sheffield is looking to engage an integrated public affairs and media relations agency to support our work to strengthen our relationships and engagement with influential stakeholders and build our reputation as a global leader. You will provide imaginative, high-level strategic support and valuable proactive insight to our Public Affairs and Media and PR Teams to deliver impactful external engagement, influencing and communications activities that enhance and protect our influence and profile with government, media outlets and other key audiences. The ideal partner will bring established networks, deep sectoral expertise, and a proven track record in securing high-profile media coverage and driving effective public affairs campaigns. The full specification can be found in the ITT documentation which will be available to download from the NEUPC Delta eSourcing platform.",
+      "buyer": "The University of Sheffield",
+      "published": "2026-12-07T13:18:49Z",
+      "deadline": "2027-01-18T13:00:00Z",
+      "value": null,
+      "region": "UKE32",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79416000",
+        "79416100",
+        "79416200"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115607-2026"
+    },
+    {
+      "id": "115397-2026",
+      "ocid": "ocds-h6vhtk-07c816",
+      "title": "227/070 ESS Innovate Impact study",
+      "description": "City St. George’s university, on behalf of the ESS ERIC HQ, is seeking to commission a comparative study to assess the policy and practice impact of the European Social Survey (ESS). This will be assessing the impact of the ESS on policy-making, institutions, professional practitioners, and other groups outside academia in the 31 Member and Observer countries of ESS ERIC.",
+      "buyer": "City St. George's University of London",
+      "published": "2026-12-07T09:26:26Z",
+      "deadline": "2027-01-06T12:00:00Z",
+      "value": null,
+      "region": "UKI",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79315000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115397-2026"
+    },
     {
       "id": "115343-2026",
       "ocid": "ocds-h6vhtk-07cbad",
@@ -330,45 +445,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/113789-2026"
     },
     {
-      "id": "113750-2026",
-      "ocid": "ocds-h6vhtk-078f1c",
-      "title": "Implementing and Testing a Single Unique Identifier for Children within school MIS – Alpha",
-      "description": "The Department for Education is undertaking a competitive procurement to appoint up to two school Management Information System (MIS) suppliers to participate in the Alpha phase of the Single Unique Identifier programme. The Alpha will test the integration of participating suppliers’ MIS platforms with the Department for Education-hosted Get an Identifier service. This will enable authorised access to retrieve NHS numbers and GP details obtained through NHS England’s Personal Demographics Service. Each supplier will be expected to support the recruitment and participation of its existing school customers, with up to 10 schools participating across the Alpha. Suppliers will work with selected schools to plan, develop, implement, onboard, test and support the required capability within live school MIS environments. The required services are expected to include: designing and developing the",
-      "buyer": "Department for Education",
-      "published": "2026-12-01T16:03:39Z",
-      "deadline": "2027-01-08T16:30:00Z",
-      "value": 300000.0,
-      "region": null,
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "72262000",
-        "72263000",
-        "72265000",
-        "72266000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/113750-2026"
-    },
-    {
-      "id": "113720-2026",
-      "ocid": "ocds-h6vhtk-07c816",
-      "title": "227/070 ESS Innovate Impact study",
-      "description": "City St. George’s university, on behalf of the ESS ERIC HQ, is seeking to commission a comparative study to assess the policy and practice impact of the European Social Survey (ESS). This will be assessing the impact of the ESS on policy-making, institutions, professional practitioners, and other groups outside academia in the 31 Member and Observer countries of ESS ERIC. For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-London:-Social-research-services./37YEGQMA66 To respond to this opportunity, please click here: https://www.delta-esourcing.com/respond/37YEGQMA66",
-      "buyer": "City St. George's University of London",
-      "published": "2026-12-01T15:37:14Z",
-      "deadline": "2027-01-06T12:00:00Z",
-      "value": null,
-      "region": "UKI",
-      "tags": [
-        "research"
-      ],
-      "cpv": [
-        "79315000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/113720-2026"
-    },
-    {
       "id": "113643-2026",
       "ocid": "ocds-h6vhtk-07c7e7",
       "title": "AI Growth Zone Programme (3): Delivery for Ecosystem Profile and Coordination",
@@ -541,8 +617,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 7,
-    "raw_releases_checked": 574,
+    "matched_in_latest_sync": 6,
+    "raw_releases_checked": 478,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
