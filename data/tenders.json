@@ -1,7 +1,123 @@
 {
-  "updated_at": "2026-12-07T19:51:59.687583Z",
+  "updated_at": "2026-12-08T18:42:32.512830Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "116321-2026",
+      "ocid": "ocds-h6vhtk-07cd3e",
+      "title": "Resident insights research for FlexFlats project",
+      "description": "BACKGROUND This insights research will form part of a wider project - FlexFlats - which is testing approaches for the collection of flexible plastics (also referred to as plastic bags and wrapping) from residents living in purposebuilt flats. The wider FlexFlats project is Department for Environment, Food and Rural Affairs (DEFRA) funded, and ReLondon led. The Government's collection and packaging reforms represent one of the biggest changes to the UK's waste and recycling sector for c.25 years. Simpler Recycling aims to make it easier for households and businesses to recycle, including making provisions by 31 March 2030 for all local authorities in England to collect plastic bags and wrapping (flexible / flexible plastics) for recycling from all households. The FlexFlats project aims to understand how local authorities can provide an efficient and effective flexibles collection service ",
+      "buyer": "London Waste and Recycling Board operating as ReLondon",
+      "published": "2026-12-08T16:54:46Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 45833.0,
+      "region": "UK",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79310000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27095"
+    },
+    {
+      "id": "116304-2026",
+      "ocid": "ocds-h6vhtk-07caa7",
+      "title": "Microsoft 365 Multi-Tenant Configuration Platform",
+      "description": "You have been invited to bid for the supply of a Microsoft 365 multi-tenant configuration platform for IDT Services, Telford & Wrekin Council. The platform will support consistent, secure and auditable configuration across multiple school Microsoft 365 tenants from a single portal.",
+      "buyer": "Borough of Telford & Wrekin",
+      "published": "2026-12-08T16:28:25Z",
+      "deadline": "2026-12-18T12:00:00Z",
+      "value": 30000.0,
+      "region": null,
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72212517"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/116304-2026"
+    },
+    {
+      "id": "116111-2026",
+      "ocid": "ocds-h6vhtk-07cd65",
+      "title": "Multi-Agency Community Safety Intelligence and Analytical Services",
+      "description": "North Northamptonshire Council is seeking information from organisations capable of providing community safety intelligence, multi-agency analytical services and data-driven insight to support prevention, partnership working and evidence-based decision making. Information gathered through this Expression of Interest will help the Council understand market capability, access to relevant datasets, delivery models, indicative costs and value for money and inform future commissioning decisions. This Expression of Interest is a market engagement exercise only and does not constitute a procurement process, contract award or commitment by the Council to procure services The findings may be used to inform the Council's decision on the most appropriate commissioning route, including whether there is evidence of competition in the market or whether an alternative procurement approach may be justif",
+      "buyer": "North Northamptonshire Council",
+      "published": "2026-12-08T13:48:50Z",
+      "deadline": "2027-01-08T23:59:59Z",
+      "value": 20833.0,
+      "region": "UKF25",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "72316000",
+        "72322000",
+        "73210000",
+        "79315000",
+        "79419000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27114"
+    },
+    {
+      "id": "116097-2026",
+      "ocid": "ocds-h6vhtk-07b794",
+      "title": "Digital development partner and content management system platform implementation",
+      "description": "UK Sport is seeking to appoint a supplier to provide website development services and a headless Software as a Service (SaaS) content management platform. The successful supplier will work with UK Sport to design, develop, implement and support its website and associated digital services, providing a modern, accessible, secure and user-focused solution. The requirement includes the provision and ongoing support of the headless CMS platform, alongside the technical development and associated services required to deliver and maintain the website. Further information on the scope of the requirement, deliverables and evaluation process is provided within the Invitation to Tender document.",
+      "buyer": "THE UNITED KINGDOM SPORTS COUNCIL",
+      "published": "2026-12-08T13:30:26Z",
+      "deadline": "2026-12-16T15:00:00Z",
+      "value": 258333.0,
+      "region": "UK",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72413000",
+        "72415000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26567"
+    },
+    {
+      "id": "115919-2026",
+      "ocid": "ocds-h6vhtk-058eb4",
+      "title": "Tactical Communications Logistics Support",
+      "description": "The Tactical Communications Logistics Support (TCLS) contract will provide spares and repair support and stock management to meet prescribed availability requirements within the available budget. The service provider will monitor spares and repairs requirements through a contractor demand forecast, organise repairs, and recommend future purchases (of spares) for the Authority to authorise.",
+      "buyer": "Ministry of Defence",
+      "published": "2026-12-08T10:04:44Z",
+      "deadline": null,
+      "value": 550000000.0,
+      "region": "UK",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "35712000",
+        "50330000",
+        "63120000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115919-2026"
+    },
+    {
+      "id": "115845-2026",
+      "ocid": "ocds-h6vhtk-07ccd2",
+      "title": "WS3446851398 2026 Transactional Print and Postal",
+      "description": "Transactional Print and Postal Distribution is a core operational service that enables the end-to-end production and delivery of high-volume customer communications, including billing, letters, notices, and payments. It typically encompasses secure data handling, bulk printing, fulfilment (e.g. enclosing and packaging), payment card or cheque production, and distribution via postal networks. This will also include Adhoc print and communications",
+      "buyer": "Anglian Water Services Ltd",
+      "published": "2026-12-07T21:56:09Z",
+      "deadline": null,
+      "value": 4000000.0,
+      "region": null,
+      "tags": [
+        "design"
+      ],
+      "cpv": [
+        "79823000",
+        "79824000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/115845-2026"
+    },
     {
       "id": "115816-2026",
       "ocid": "ocds-h6vhtk-07ccc1",
@@ -197,24 +313,6 @@
         "79342200"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/115206-2026"
-    },
-    {
-      "id": "114871-2026",
-      "ocid": "ocds-h6vhtk-07caa7",
-      "title": "Microsoft 365 Multi-Tenant Configuration Platform",
-      "description": "You have been invited to bid for the supply of a Microsoft 365 multi-tenant configuration platform for IDT Services, Telford & Wrekin Council. The platform will support consistent, secure and auditable configuration across multiple school Microsoft 365 tenants from a single portal.",
-      "buyer": "Borough of Telford & Wrekin",
-      "published": "2026-12-03T16:54:15Z",
-      "deadline": "2026-12-18T12:00:00Z",
-      "value": 30000.0,
-      "region": null,
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "72212517"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/114871-2026"
     },
     {
       "id": "114845-2026",
@@ -466,25 +564,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/113643-2026"
     },
     {
-      "id": "113170-2026",
-      "ocid": "ocds-h6vhtk-07b794",
-      "title": "Digital development partner and content management system platform implementation",
-      "description": "UK Sport is seeking to appoint a supplier to provide website development services and a headless Software as a Service (SaaS) content management platform. The successful supplier will work with UK Sport to design, develop, implement and support its website and associated digital services, providing a modern, accessible, secure and user-focused solution. The requirement includes the provision and ongoing support of the headless CMS platform, alongside the technical development and associated services required to deliver and maintain the website. Further information on the scope of the requirement, deliverables and evaluation process is provided within the Invitation to Tender document.",
-      "buyer": "THE UNITED KINGDOM SPORTS COUNCIL",
-      "published": "2026-11-30T15:34:47Z",
-      "deadline": "2026-12-11T15:00:00Z",
-      "value": 258333.0,
-      "region": "UK",
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "72413000",
-        "72415000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-25437"
-    },
-    {
       "id": "112039-2026",
       "ocid": "ocds-h6vhtk-07c479",
       "title": "PUBLIC AFFAIRS SERVICES – DATA LAB",
@@ -617,8 +696,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 6,
-    "raw_releases_checked": 478,
+    "matched_in_latest_sync": 13,
+    "raw_releases_checked": 947,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
