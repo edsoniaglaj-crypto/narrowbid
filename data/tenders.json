@@ -1,7 +1,70 @@
 {
-  "updated_at": "2026-12-09T21:16:53.924915Z",
+  "updated_at": "2026-12-10T23:01:19.639748Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "117338-2026",
+      "ocid": "ocds-h6vhtk-07cff2",
+      "title": "Boston College: Provision of a Financial Management System",
+      "description": "The College currently utilises a Financial Management System via the Open Accounts system. This contract is due to expire automatically on 11.06.27. The intended outcome of the process is to determine the most advantageous tender(s) (MAT) and select a suitable Financial Management System, capable of meeting all the College’s specified requirements for implementation no later than 01.06.27 to ensure seamless continuity of system functionality for the College. All documents are available from the In-tend portal free of charge at https://supplier.in-tend.co.uk/educationportal/home",
+      "buyer": "Boston College",
+      "published": "2026-12-10T17:11:07Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": null,
+      "region": "UKF3",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48440000",
+        "48441000",
+        "48442000",
+        "48812000",
+        "72212442"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/117338-2026"
+    },
+    {
+      "id": "117313-2026",
+      "ocid": "ocds-h6vhtk-07c51d",
+      "title": "Leadenhall Integrated Marketing Consultancy",
+      "description": "The City of London Corporation seeking to appoint an agency with destination marketing experience that can deliver a joined-up strategy, creative thinking and day-to-day execution, positioning Leadenhall Market as a leading London destination for visitors, workers, residents, businesses and tourists. The scope of works for the integrated agency is to deliver PR, website management, social media services and event management services. The agency will report to the Asset Management team and Marketing Lead and will support the strategic positioning of Leadenhall Market. KEY OBJECTIVES • Raise the profile of Leadenhall Market through proactive PR • Maintain and improve Leadenhall Market’s digital presence • Grow and engage a loyal community across social media channels • Support Asset Management and Marketing Lead to create and deliver integrated campaigns and events • Maintain tenant commun",
+      "buyer": "The Mayor and Commonalty and Citizens of the City of London",
+      "published": "2026-12-10T16:45:47Z",
+      "deadline": "2027-01-20T12:00:00Z",
+      "value": 1776000.0,
+      "region": "UK",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79413000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/117313-2026"
+    },
+    {
+      "id": "116964-2026",
+      "ocid": "ocds-h6vhtk-06e856",
+      "title": "Provision of Radio Frequency Identification (RFID) Self-Service Systems for Libraries",
+      "description": "Caerphilly County Borough Council (the “Authority”) is seeking to procure a Contract for the Provision of Radio Frequency Identification (RFID) Self-Service Systems for Libraries. The Council's Library Service is seeking to procure a comprehensive RFID solution comprising the supply, installation and commissioning of new RFID self-service terminals and compliant RFID Tag Pads (if required), the provision of RFID management and performance monitoring software, and an ongoing maintenance and support service. Full details can be found in the ITT.",
+      "buyer": "Caerphilly County Borough Council",
+      "published": "2026-12-10T11:04:46Z",
+      "deadline": "2027-01-19T12:00:00Z",
+      "value": 100000.0,
+      "region": "UKL16",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "30238000",
+        "39155100",
+        "48160000",
+        "72212160",
+        "79995000",
+        "92510000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/116964-2026"
+    },
     {
       "id": "116802-2026",
       "ocid": "ocds-h6vhtk-07b794",
@@ -694,8 +757,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 19,
-    "raw_releases_checked": 1466,
+    "matched_in_latest_sync": 9,
+    "raw_releases_checked": 1511,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
