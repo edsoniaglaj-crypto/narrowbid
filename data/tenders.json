@@ -1,7 +1,65 @@
 {
-  "updated_at": "2026-12-10T23:01:19.639748Z",
+  "updated_at": "2026-12-11T23:42:10.739489Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "117862-2026",
+      "ocid": "ocds-h6vhtk-078576",
+      "title": "The Disposal, Recycling and Auctioning of Non-Police Vehicles for West Yorkshire Police and Humberside Police",
+      "description": "The scrapping, recycling and sale of abandoned, seized, collision damaged, burnt out and crime related non-police vehicles and associated items for both West Yorkshire Police (Lot 1) and Humberside Police (Lot 2) who are collaborating on this procurement with the intention of awarding their own individual contracts. The estimated annual volumes of auction vehicles are: - 1,963 for WYP (Lot 1) - 489 for HP (Lot 2) The estimated annual volumes of scrapped vehicles are: - 5,217 for WYP (Lot 1) - 1,776 for HP (Lot 2)",
+      "buyer": "West Yorkshire Combined Authority",
+      "published": "2026-12-11T18:01:23Z",
+      "deadline": "2027-01-11T14:00:00Z",
+      "value": null,
+      "region": "UKE4, UKE12",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "34300000",
+        "50190000",
+        "79342400"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/117862-2026"
+    },
+    {
+      "id": "117793-2026",
+      "ocid": "ocds-h6vhtk-07d0f9",
+      "title": "Media Buying for Behaviour Change Stop Smoking Campaign in Greater Manchester",
+      "description": "NHS Greater Manchester is seeking to commission a specialist media planning and buying partner to support the delivery of a new generation of always-on stop smoking campaign activity across Greater Manchester. This represents a significant evolution from previous short-burst campaign activity, moving towards an insight-led programme of communications that can engage different audiences, through different channels, at different stages of the quitting journey throughout the year, with different call to actions of support. The media partner will play a critical role in translating campaign strategy, insight, audience segmentation and creative development into an effective media approach that supports behaviour change outcomes. This will include strategic media planning, audience targeting, media buying, optimisation, reporting and performance recommendations. The commission will support the",
+      "buyer": "NHS Greater Manchester Integrated Care Board",
+      "published": "2026-12-11T15:44:48Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 689000.0,
+      "region": "UK",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79341400"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/117793-2026"
+    },
+    {
+      "id": "117398-2026",
+      "ocid": "ocds-h6vhtk-07d00f",
+      "title": "Flexible Lifelong Learning OPM",
+      "description": "Cardiff University’s new Institute for Flexible Lifelong Learning, established in August 2026, brings together the University’s long established lifelong learning and professional development portfolios into a single Institute with an expanded, future-focused approach to flexible study. The Institute builds on our strong foundations with a clear ambition – to make Cardiff University a “learning partner for life”, offering education that fits around work, life and changing career needs. To support this ambition, Cardiff University are procuring the services of an Online Programme Management (OPM) as a flexible partner to provide specialist expertise and operational support for the development, launch and growth of a portfolio of fully online postgraduate programmes, with the first programmes expected to commence recruitment from Spring/Summer 2027 with the first cohort of students anticip",
+      "buyer": "Cardiff University",
+      "published": "2026-12-11T09:17:03Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 5000000.0,
+      "region": "UKL22",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "75121000",
+        "79340000",
+        "80000000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/117398-2026"
+    },
     {
       "id": "117338-2026",
       "ocid": "ocds-h6vhtk-07cff2",
@@ -399,25 +457,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/115206-2026"
     },
     {
-      "id": "114845-2026",
-      "ocid": "ocds-h6vhtk-07b982",
-      "title": "ITT - Historic England’s work with young people: youth-sector research and Young Advisers evaluation - UID 399",
-      "description": "Historic England is commissioning consultancy research to identify its enabling role within the youth sector and evaluate the Young Advisers programme. The findings will inform strategic choices, partnerships and practical next steps for its work with young people. Full details can be found in the ITT.",
-      "buyer": "Historic England",
-      "published": "2026-12-03T16:31:04Z",
-      "deadline": "2026-12-11T09:30:00Z",
-      "value": 45000.0,
-      "region": null,
-      "tags": [
-        "research"
-      ],
-      "cpv": [
-        "73210000",
-        "79315000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/114845-2026"
-    },
-    {
       "id": "114838-2026",
       "ocid": "ocds-h6vhtk-0778b7",
       "title": "PHS01627 Storage, Collation & Distribution of PHS Marketing Materials",
@@ -508,26 +547,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/114381-2026"
     },
     {
-      "id": "114331-2026",
-      "ocid": "ocds-h6vhtk-078576",
-      "title": "The Disposal, Recycling and Auctioning of Non-Police Vehicles for West Yorkshire Police and Humberside Police",
-      "description": "The scrapping, recycling and sale of abandoned, seized, collision damaged, burnt out and crime related non-police vehicles and associated items for both West Yorkshire Police (Lot 1) and Humberside Police (Lot 2) who are collaborating on this procurement with the intention of awarding their own individual contracts. The estimated annual volumes of auction vehicles are: - 1,963 for WYP (Lot 1) - 489 for HP (Lot 2) The estimated annual volumes of scrapped vehicles are: - 5,217 for WYP (Lot 1) - 1,776 for HP (Lot 2)",
-      "buyer": "West Yorkshire Combined Authority",
-      "published": "2026-12-02T16:30:31Z",
-      "deadline": "2027-01-07T14:00:00Z",
-      "value": null,
-      "region": "UKE4, UKE12",
-      "tags": [
-        "marketing"
-      ],
-      "cpv": [
-        "34300000",
-        "50190000",
-        "79342400"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/114331-2026"
-    },
-    {
       "id": "114179-2026",
       "ocid": "ocds-h6vhtk-07c92d",
       "title": "Lowestoft Town Hall Website Design and Development",
@@ -545,39 +564,6 @@
         "72415000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26742"
-    },
-    {
-      "id": "113965-2026",
-      "ocid": "ocds-h6vhtk-05553f",
-      "title": "ID 6575748 - DFE – OITFET - Provision, Implementation, and Support of a Case Management System, Customer Portal and Integration with a Public Register",
-      "description": "Department for Economy (DfE), Office of the Industrial Tribunals and Fair Employment Tribunal (OITFET), have a requirement for the provision, implementation, and support of a Case Management System, Customer Portal and integration with their Public Register. Suppliers should refer to Schedule 2 - Specification for full details relating to the deliverables and requirements of this contract.",
-      "buyer": "Department for the Economy",
-      "published": "2026-12-02T10:43:36Z",
-      "deadline": "2026-12-11T15:00:00Z",
-      "value": 3506954.0,
-      "region": "UKN",
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "72000000",
-        "72200000",
-        "72230000",
-        "72250000",
-        "72252000",
-        "72260000",
-        "72261000",
-        "72262000",
-        "72263000",
-        "72268000",
-        "72300000",
-        "72310000",
-        "72317000",
-        "72320000",
-        "72322000",
-        "72330000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/113965-2026"
     },
     {
       "id": "113961-2026",
@@ -757,8 +743,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 9,
-    "raw_releases_checked": 1511,
+    "matched_in_latest_sync": 8,
+    "raw_releases_checked": 1513,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
