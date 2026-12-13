@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:25:12.512997Z",
+  "updated_at": "2026-12-13T21:52:46.265274Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
     {
@@ -743,8 +743,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 6,
-    "raw_releases_checked": 1035,
+    "matched_in_latest_sync": 3,
+    "raw_releases_checked": 524,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
