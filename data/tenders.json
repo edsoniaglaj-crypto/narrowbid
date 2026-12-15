@@ -1,7 +1,99 @@
 {
-  "updated_at": "2026-12-13T21:52:46.265274Z",
+  "updated_at": "2026-12-15T02:02:55.530370Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "118348-2026",
+      "ocid": "ocds-h6vhtk-06d2ab",
+      "title": "NOE CPC Total Technology Solutions II",
+      "description": "NOE CPC are issuing a tender under the Procurement Act 2023 to establish an open Framework following the open competitive procedure procurement route, consisting of a series of 3 frameworks as follows; Framework 1 (3 years); Framework 2 (3 years); Framework 3 (2 Years). The Total Technology Solutions 2 open Framework will replace the Total Technology Solutions Framework (2022/S 000-011806) and will offer the NHS and wider UK public sector, a compliant route to market for the purchase of ICT products and services across the categories of non-clinical hardware, software and services, both in isolation or in any combination as part of a complete solution. It has been designed to be accessible to all types and size of supplier including OEM's, VaR's, SME's and large enterprises. The Framework is expected to run from 01/09/27 to 31/08/30 (Framework 1).",
+      "buyer": "Leeds and York Partnership NHS Foundation Trust, trading as North of England NHS Commercial Procurement Collaborative (\"NOE CPC\")",
+      "published": "2026-12-14T17:08:13Z",
+      "deadline": "2027-02-01T12:00:00Z",
+      "value": 2200000000.0,
+      "region": null,
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "30200000",
+        "30210000",
+        "32400000",
+        "32412100",
+        "48000000",
+        "48730000",
+        "64200000",
+        "72000000",
+        "72212730",
+        "72222000",
+        "72222300",
+        "72224000",
+        "72300000",
+        "72500000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/118348-2026"
+    },
+    {
+      "id": "118267-2026",
+      "ocid": "ocds-h6vhtk-07d1fd",
+      "title": "ID 6740140 - DFI - Public and Community Transport - Renewal of Concessionary Smartpass Printing Contract",
+      "description": "The Department for Infrastructure (DfI) requires a Supplier for the consolidated print and fulfilment of several key documents related to the Concessionary Fares Scheme. The Supplier must print and deliver application forms for a range of eligibility categories (and accompanying pre-print envelopes) and Sundry standalone pre-print envelopes. Suppliers should refer to the Specification Schedule for full detail on the requirements of this contract. Neither CPD nor the Buyer can provide any guarantee as to the level of business under this contract.",
+      "buyer": "Department for Infrastructure (DfI)",
+      "published": "2026-12-14T15:46:37Z",
+      "deadline": "2027-01-11T15:00:00Z",
+      "value": 120000.0,
+      "region": "UKN",
+      "tags": [
+        "design"
+      ],
+      "cpv": [
+        "79800000",
+        "79810000",
+        "79820000",
+        "79823000",
+        "79824000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/118267-2026"
+    },
+    {
+      "id": "118066-2026",
+      "ocid": "ocds-h6vhtk-07d183",
+      "title": "The Sale and Marketing of Shared Ownership Properties.",
+      "description": "Stroud District Council Council requires the services of an experienced sales and marketing agent to market and manage the sale of its shared ownership properties. The appointed agent shall provide a complete sales service from initial marketing through to legal completion and handover of all required documentation. Please see the procurement documents on www.supplyingthesouthwest.org.uk for further details.",
+      "buyer": "Stroud District Council",
+      "published": "2026-12-14T12:24:24Z",
+      "deadline": "2027-01-15T12:00:00Z",
+      "value": 41666.0,
+      "region": "UKK13",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "70000000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/118066-2026"
+    },
+    {
+      "id": "117914-2026",
+      "ocid": "ocds-h6vhtk-07d131",
+      "title": "Communications System Doncaster Sheffield Airport (DSA)",
+      "description": "The Council is inviting tenders for the following Lots: LOT 1 Voice Communication Control System (VCCS) only LOT 2 Emergency Voice Communication System (EVCS) only LOT 3 Very High Frequency Radio System (VHF) only LOT 4 Voice Data Recorder System (VDR) only LOT 5 Combined Lot 1, Lot 2, Lot 3 and Lot 4",
+      "buyer": "City of Doncaster Council",
+      "published": "2026-12-14T09:17:21Z",
+      "deadline": "2027-01-18T12:00:00Z",
+      "value": 1500000.0,
+      "region": null,
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "32200000",
+        "32342450",
+        "32344000",
+        "32573000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/117914-2026"
+    },
     {
       "id": "117862-2026",
       "ocid": "ocds-h6vhtk-078576",
@@ -743,8 +835,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 3,
-    "raw_releases_checked": 524,
+    "matched_in_latest_sync": 4,
+    "raw_releases_checked": 507,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
