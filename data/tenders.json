@@ -1,7 +1,101 @@
 {
-  "updated_at": "2026-12-16T02:27:08.571149Z",
+  "updated_at": "2026-12-16T17:22:53.679113Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "119434-2026",
+      "ocid": "ocds-h6vhtk-07d4a3",
+      "title": "Audio Visual Design and Pre-Construction Services with the Potential for Subsequent Integration Works at The National Railway Museum Futures Gallery",
+      "description": "SMG wishes to establish a contract for the provision of audio visual (AV) design consultancy and associated services under a Pre-Construction Services Agreement (PCSA) (Design Stage), followed by the supply, integration, and commissioning of AV systems and associated services through an Integration Stage appointment (Intermediate Building Contract with contractor’s design 2024). These services are sought in relation to the Railway Futures Gallery project at the National Railway Museum in York. Progression to Integration Stage will be subject to the Authority's approval of the completed design, affordability, value for money, satisfactory Design Stage performance and the relevant internal approvals. The Authority reserves the right not to proceed with Integration Stage and may, where appropriate, undertake a separate competitive procurement for the Integration Stage requirements. Appointm",
+      "buyer": "Science Museum Group",
+      "published": "2026-12-16T16:41:10Z",
+      "deadline": "2027-01-22T23:59:00Z",
+      "value": 290000.0,
+      "region": null,
+      "tags": [
+        "design"
+      ],
+      "cpv": [
+        "22314000",
+        "32321200",
+        "32321300",
+        "32351300",
+        "92521000",
+        "92521100"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119434-2026"
+    },
+    {
+      "id": "119368-2026",
+      "ocid": "ocds-h6vhtk-0783b8",
+      "title": "DHSC: Health Survey for England 2028-31",
+      "description": "The Department of Health and Social Care (DHSC) is looking to appoint a contractor to deliver the Health Survey for England (HSE) for the 2028–2031 survey years. HSE is the principal national survey used to measure and monitor the health of adults and children living in private households in England. It provides nationally representative information on health status, health-related behaviours, long-term conditions, disease prevalence and health inequalities, combining interview data with physical and biological measurements. Its findings support national and local policymaking, inform the planning of health services and enable monitoring of trends over time. The proposed requirement covers end-to-end survey delivery, including survey development, sampling, participant recruitment, mixed-mode data collection, physical and biological measurements, laboratory services, data processing, stat",
+      "buyer": "Department of Health & Social Care",
+      "published": "2026-12-16T15:47:43Z",
+      "deadline": "2027-02-17T12:00:00Z",
+      "value": 37200000.0,
+      "region": "UKC, UKD, UKF, UKG, UKH, UKJ, UKK",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "72316000",
+        "72317000",
+        "73110000",
+        "79311000",
+        "79311200",
+        "79311300",
+        "85111810",
+        "85145000",
+        "85148000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119368-2026"
+    },
+    {
+      "id": "119335-2026",
+      "ocid": "ocds-h6vhtk-07d465",
+      "title": "NEP Partner Framework",
+      "description": "The Authority intends to establish a Framework for the provision of advisory, consultancy, and optimisation services to support the ongoing development and effective use of NEP Cloud and related services. The focus is on helping NEP and its members gain maximum value from the platform through continuous improvement, informed decision-making, and alignment with evolving NHS priorities. Procurement Ref: C485970 / NH2283.",
+      "buyer": "Northumbria Healthcare NHS Foundation Trust",
+      "published": "2026-12-16T15:20:15Z",
+      "deadline": "2027-02-15T12:00:00Z",
+      "value": 5000000.0,
+      "region": "UKC2, UKC21, UKC22",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48442000",
+        "72212441",
+        "72212442",
+        "72224000",
+        "80510000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119335-2026"
+    },
+    {
+      "id": "119025-2026",
+      "ocid": "ocds-h6vhtk-07d3b5",
+      "title": "Black Country-wide PCREF Independent Advisory and Assurance Function",
+      "description": "We are looking to work with a partner to provide assurance, constructive challenge and meaningful community oversight of delivery of the Patient and Carer Race Equality Framework (PCREF) and the Trust’s anti-racism work across the Black Country. The requirement is to help ensure that racialised communities have a strong and credible voice in how the Trust identifies racial inequalities, makes decisions and delivers improvement, with a clear focus on translating community insight and evidence into measurable organisational action. The successful provider will work across Dudley, Sandwell, Walsall and Wolverhampton, coordinating with local community partners and engaging inclusively with communities. The work will include scrutinising evidence and progress, bringing community priorities into Trust governance and follow-up, strengthening two-way and accessible feedback between communities a",
+      "buyer": "Black Country Healthcare NHS Foundation Trust",
+      "published": "2026-12-16T10:25:47Z",
+      "deadline": "2027-01-11T12:00:00Z",
+      "value": 58333.33,
+      "region": "UKG36, UKG38, UKG37, UKG39, UKG, UKG3",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "73210000",
+        "79313000",
+        "79315000",
+        "79419000",
+        "98133100",
+        "98200000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119025-2026"
+    },
     {
       "id": "118869-2026",
       "ocid": "ocds-h6vhtk-07d35e",
@@ -844,8 +938,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 8,
-    "raw_releases_checked": 1034,
+    "matched_in_latest_sync": 12,
+    "raw_releases_checked": 1581,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
