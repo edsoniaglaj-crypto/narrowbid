@@ -1,7 +1,81 @@
 {
-  "updated_at": "2026-12-15T02:02:55.530370Z",
+  "updated_at": "2026-12-16T02:27:08.571149Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "118869-2026",
+      "ocid": "ocds-h6vhtk-07d35e",
+      "title": "Invitation to Tender for the provision of advertising and marketing services",
+      "description": "This procurement relates to the provision of advertising and marketing services to Visit Belfast. Visit Belfast is seeking to appoint a suitably qualified, experienced and competent advertising agency that is able to assist Visit Belfast in promoting the Belfast City Region as a world class visitor destination. Visit Belfast is seeking to appoint a service provider to provide the required services for a three year period (with a possible maximum one year extension, at the sole discretion of Visit Belfast). For clarity, estimated value of the contract below is based on a maximum potential contract duration of 4 years. The estimated value of the contract per annum is between £500,000 and £1,000,000 per annum, but annual spend under the contract is likely to vary from year to year according to Visit Belfast's funding, priorities and the city's events programme.",
+      "buyer": "BELFAST VISITOR AND CONVENTION BUREAU LIMITED",
+      "published": "2026-12-15T16:40:18Z",
+      "deadline": "2027-01-29T12:00:00Z",
+      "value": 4000000.0,
+      "region": "UKN",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/118869-2026"
+    },
+    {
+      "id": "118800-2026",
+      "ocid": "ocds-h6vhtk-07d32f",
+      "title": "BAF26042 - Website Development & Managed Support Service",
+      "description": "Bron Afon Community Housing is looking for a website partner to design, build, support and continuously improve a new public website at bronafon.org. Bron Afons current website works, but it has grown over time and no longer reflects who we are or how our customers want to use it. We are not asking for a like-for-like rebuild. We want a modern, accessible, bilingual website that does everything the current site does, and does it better, with the flexibility to keep evolving as our services change. This tender sets out what Bron Afon needs, how we will work with the partner we choose, and how we will judge whether the work is done well. It brings together the business and content requirements owned by the Communications team, the technical and security requirements owned by our ICT team, and the operating model we have agreed internally.",
+      "buyer": "Bron Afon Community Housing",
+      "published": "2026-12-15T15:49:36Z",
+      "deadline": "2027-01-15T12:00:00Z",
+      "value": 50000.0,
+      "region": "UKL",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48500000",
+        "72200000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/118800-2026"
+    },
+    {
+      "id": "118481-2026",
+      "ocid": "ocds-h6vhtk-07d275",
+      "title": "BAF26042 - Website Development & Managed Support Service",
+      "description": "Bron Afon Community Housing is looking for a website partner to design, build, support and continuously improve a new public website at bronafon.org. Bron Afons current website works, but it has grown over time and no longer reflects who we are or how our customers want to use it. We are not asking for a like-for-like rebuild. We want a modern, accessible, bilingual website that does everything the current site does, and does it better, with the flexibility to keep evolving as our services change. This tender sets out what Bron Afon needs, how we will work with the partner we choose, and how we will judge whether the work is done well. It brings together the business and content requirements owned by the Communications team, the technical and security requirements owned by our ICT team, and the operating model we have agreed internally.",
+      "buyer": "Bron Afon Community Housing",
+      "published": "2026-12-15T10:31:57Z",
+      "deadline": "2027-01-15T12:00:00Z",
+      "value": 50000.0,
+      "region": "UKL",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "48500000",
+        "72200000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/118481-2026"
+    },
+    {
+      "id": "118412-2026",
+      "ocid": "ocds-h6vhtk-07cd3e",
+      "title": "Resident insights research for FlexFlats project",
+      "description": "BACKGROUND This insights research will form part of a wider project - FlexFlats - which is testing approaches for the collection of flexible plastics (also referred to as plastic bags and wrapping) from residents living in purposebuilt flats. The wider FlexFlats project is Department for Environment, Food and Rural Affairs (DEFRA) funded, and ReLondon led. The Government's collection and packaging reforms represent one of the biggest changes to the UK's waste and recycling sector for c.25 years. Simpler Recycling aims to make it easier for households and businesses to recycle, including making provisions by 31 March 2030 for all local authorities in England to collect plastic bags and wrapping (flexible / flexible plastics) for recycling from all households. The FlexFlats project aims to understand how local authorities can provide an efficient and effective flexibles collection service ",
+      "buyer": "London Waste and Recycling Board operating as ReLondon",
+      "published": "2026-12-15T09:06:27Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 45833.0,
+      "region": "UK",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79310000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27558"
+    },
     {
       "id": "118348-2026",
       "ocid": "ocds-h6vhtk-06d2ab",
@@ -254,24 +328,6 @@
         "79315000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/116793-2026"
-    },
-    {
-      "id": "116329-2026",
-      "ocid": "ocds-h6vhtk-07cd3e",
-      "title": "Resident insights research for FlexFlats project",
-      "description": "BACKGROUND This insights research will form part of a wider project - FlexFlats - which is testing approaches for the collection of flexible plastics (also referred to as plastic bags and wrapping) from residents living in purposebuilt flats. The wider FlexFlats project is Department for Environment, Food and Rural Affairs (DEFRA) funded, and ReLondon led. The Government's collection and packaging reforms represent one of the biggest changes to the UK's waste and recycling sector for c.25 years. Simpler Recycling aims to make it easier for households and businesses to recycle, including making provisions by 31 March 2030 for all local authorities in England to collect plastic bags and wrapping (flexible / flexible plastics) for recycling from all households. The FlexFlats project aims to understand how local authorities can provide an efficient and effective flexibles collection service ",
-      "buyer": "London Waste and Recycling Board operating as ReLondon",
-      "published": "2026-12-08T17:09:43Z",
-      "deadline": "2027-01-08T12:00:00Z",
-      "value": 45833.0,
-      "region": "UK",
-      "tags": [
-        "research"
-      ],
-      "cpv": [
-        "79310000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27095"
     },
     {
       "id": "116304-2026",
@@ -785,58 +841,11 @@
         "79342000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/108678-2026"
-    },
-    {
-      "id": "108199-2026",
-      "ocid": "ocds-h6vhtk-07bc24",
-      "title": "Glasgow Business Growth Framework - Phase 4",
-      "description": "Glasgow City Council (the Council) requires a framework of suppliers to deliver a range of business growth consultancy services to eligible organisations across the city to aide a sustainable growth agenda and improve business start-up and survival rates. As the organisations accessing support via this Framework have different needs, the services provided must be offered flexibly. This includes, but is not limited to, face to face, digitally, by phone and one to one at suitable times and locations. The Framework is made up of 10 Lots as detailed below and aligned to the specialist area of business support to be provided. Please note funding is currently confirmed for the first two years of the Framework. This therefore represents the estimated minimum total Framework value. Should funding equal to this initial value be subsequently secured this will be used to deliver years three and fou",
-      "buyer": "Glasgow City Council",
-      "published": "2026-11-13T16:52:40Z",
-      "deadline": "2026-12-15T12:00:00Z",
-      "value": 3800000,
-      "region": "UKM82",
-      "tags": [
-        "web",
-        "marketing",
-        "design"
-      ],
-      "cpv": [
-        "66170000",
-        "66171000",
-        "66519310",
-        "71314300",
-        "72212481",
-        "72220000",
-        "72221000",
-        "72224000",
-        "72242000",
-        "72413000",
-        "73000000",
-        "73220000",
-        "79340000",
-        "79342000",
-        "79400000",
-        "79410000",
-        "79411000",
-        "79411100",
-        "79412000",
-        "79413000",
-        "79414000",
-        "79415200",
-        "79418000",
-        "79421200",
-        "79822500",
-        "79930000",
-        "79933000",
-        "90713000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/108199-2026"
     }
   ],
   "info": {
-    "matched_in_latest_sync": 4,
-    "raw_releases_checked": 507,
+    "matched_in_latest_sync": 8,
+    "raw_releases_checked": 1034,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
