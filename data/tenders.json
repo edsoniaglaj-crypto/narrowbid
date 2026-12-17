@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-16T17:22:53.679113Z",
+  "updated_at": "2026-12-17T13:23:14.449166Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "119592-2026",
+      "ocid": "ocds-h6vhtk-07d4fc",
+      "title": "NHS Wales Staff Survey",
+      "description": "Health Education and Improvement Wales (HEIW) is the statutory education and strategic workforce organisation for NHS Wales. As a Special Health Authority with an all-Wales remit, we work with partners across health, social care, education and government to strengthen the workforce that underpins care in NHS Wales. As the national body for workforce planning, education, training and leadership, we play a system-wide role in helping NHS Wales respond to current and future workforce needs. NHS Wales Shared Services Partnership (NWSSP), as hosted by Velindre University NHS Trust (VUNHST), are issuing this Notice on behalf of HEIW to advise the marketplace on an opportunity to support HEIW in providing the annual NHS Wales Staff Survey. The requirement is to provide a survey platform and associated operational administration for the 2027 NHS Wales Staff Survey, serving approximately 161,000 ",
+      "buyer": "Health Education and Improvement Wales",
+      "published": "2026-12-17T10:32:59Z",
+      "deadline": "2027-01-20T12:00:00Z",
+      "value": 170000.0,
+      "region": "UKL",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79311000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119592-2026"
+    },
     {
       "id": "119434-2026",
       "ocid": "ocds-h6vhtk-07d4a3",
@@ -95,24 +113,6 @@
         "98200000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/119025-2026"
-    },
-    {
-      "id": "118869-2026",
-      "ocid": "ocds-h6vhtk-07d35e",
-      "title": "Invitation to Tender for the provision of advertising and marketing services",
-      "description": "This procurement relates to the provision of advertising and marketing services to Visit Belfast. Visit Belfast is seeking to appoint a suitably qualified, experienced and competent advertising agency that is able to assist Visit Belfast in promoting the Belfast City Region as a world class visitor destination. Visit Belfast is seeking to appoint a service provider to provide the required services for a three year period (with a possible maximum one year extension, at the sole discretion of Visit Belfast). For clarity, estimated value of the contract below is based on a maximum potential contract duration of 4 years. The estimated value of the contract per annum is between £500,000 and £1,000,000 per annum, but annual spend under the contract is likely to vary from year to year according to Visit Belfast's funding, priorities and the city's events programme.",
-      "buyer": "BELFAST VISITOR AND CONVENTION BUREAU LIMITED",
-      "published": "2026-12-15T16:40:18Z",
-      "deadline": "2027-01-29T12:00:00Z",
-      "value": 4000000.0,
-      "region": "UKN",
-      "tags": [
-        "marketing"
-      ],
-      "cpv": [
-        "79340000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/118869-2026"
     },
     {
       "id": "118800-2026",
@@ -938,8 +938,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 12,
-    "raw_releases_checked": 1581,
+    "matched_in_latest_sync": 11,
+    "raw_releases_checked": 1675,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
