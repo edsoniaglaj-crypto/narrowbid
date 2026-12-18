@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-17T13:23:14.449166Z",
+  "updated_at": "2026-12-18T12:57:25.711657Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "120297-2026",
+      "ocid": "ocds-h6vhtk-07cd3e",
+      "title": "Resident insights research for FlexFlats project",
+      "description": "BACKGROUND This insights research will form part of a wider project - FlexFlats - which is testing approaches for the collection of flexible plastics (also referred to as plastic bags and wrapping) from residents living in purposebuilt flats. The wider FlexFlats project is Department for Environment, Food and Rural Affairs (DEFRA) funded, and ReLondon led. The Government's collection and packaging reforms represent one of the biggest changes to the UK's waste and recycling sector for c.25 years. Simpler Recycling aims to make it easier for households and businesses to recycle, including making provisions by 31 March 2030 for all local authorities in England to collect plastic bags and wrapping (flexible / flexible plastics) for recycling from all households. The FlexFlats project aims to understand how local authorities can provide an efficient and effective flexibles collection service ",
+      "buyer": "London Waste and Recycling Board operating as ReLondon",
+      "published": "2026-12-18T12:35:06Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 45833.0,
+      "region": "UK",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79310000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27558"
+    },
+    {
+      "id": "120075-2026",
+      "ocid": "ocds-h6vhtk-07d60d",
+      "title": "PS26124 - Review and analysis of open repositories",
+      "description": "The final date and time for the submission of bids is Friday 22nd January 2027 - 11:00 DO NOT apply directly to the buyer. All tender information MUST be submitted through the Jaggaer eSourcing Portal. Brief Description UK Research and Innovation (UKRI) is inviting tenders to map and analyse the UK's digital research repositories and appraise options for improving the infrastructure that supports open access (OA) to research articles and longform outputs. The findings will inform decisions by UKRI and the research sector. The project will be conducted under three phases: 1. Planning, scoping and stakeholder engagement 2. Repository mapping, evidence gathering and analysis 3. Development and appraisal of future options Please ensure you review all attached information to ensure a full understanding of this requirement. All attachments can be found with the Supplier Attachments tab within ",
+      "buyer": "UK Research and Innovation",
+      "published": "2026-12-18T09:06:52Z",
+      "deadline": "2027-01-22T11:00:00Z",
+      "value": 70000.0,
+      "region": "UK",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "73000000",
+        "79310000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120075-2026"
+    },
+    {
+      "id": "119958-2026",
+      "ocid": "ocds-h6vhtk-07c7b5",
+      "title": "Online Programme Management (OPM) Services",
+      "description": "The University of Warwick is commencing the procurement for selected OPM services to support the development and delivery of its fully online postgraduate taught portfolio. The services will supplement Warwick’s internal capabilities, with the University retaining strategic, academic and institutional accountability. The initiative aims to advance widening participation and flexible learning through a Warwick-led operating model, supplemented by targeted external capability on a pay-per-service basis. The University anticipates a phased implementation, with service mobilisation and programme launches taking place from Autumn/Winter 2027 into early 2028. The closing date for submissions is 12 midday 25th January 2027. In order to express interest in this opportunity please go to the University of Warwick In-Tend supplier portal (https://in-tendhost.co.uk/universityofwarwick) against refer",
+      "buyer": "UNIVERSITY OF WARWICK",
+      "published": "2026-12-17T16:16:58Z",
+      "deadline": "2027-01-25T12:00:00Z",
+      "value": 6100000.0,
+      "region": null,
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000",
+        "80000000",
+        "80300000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119958-2026"
+    },
+    {
+      "id": "119930-2026",
+      "ocid": "ocds-h6vhtk-07d5c1",
+      "title": "Marketing Print and Fulfilment Services",
+      "description": "Lancaster University is seeking an experienced supplier to provide Marketing Print and Fulfilment services, including print production of the University's prospectuses and associated marketing materials, together with storage, distribution and fulfilment services. The procurement will be conducted in two stages. Stage 1 is an Invitation to Participate (ITP), open to all interested suppliers, comprising a Procurement Specific Questionnaire (PSQ) and acceptance of the University's terms and conditions. Shortlisted suppliers will then be invited to submit a full tender at Stage 2 (ITT). The contract will run for an initial period of 2 years (17th May 2027 - 16th May 2029), with the option to extend for up to a further 2 years (1+1), to a maximum end date of May 2031.",
+      "buyer": "UNIVERSITY OF LANCASTER",
+      "published": "2026-12-17T15:51:35Z",
+      "deadline": null,
+      "value": 600000.0,
+      "region": "UKC, UKD, UKE, UKF, UKG, UKH, UKI, UKJ, UKK",
+      "tags": [
+        "marketing",
+        "design"
+      ],
+      "cpv": [
+        "79810000",
+        "79820000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/119930-2026"
+    },
     {
       "id": "119592-2026",
       "ocid": "ocds-h6vhtk-07d4fc",
@@ -151,24 +228,6 @@
         "72200000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/118481-2026"
-    },
-    {
-      "id": "118412-2026",
-      "ocid": "ocds-h6vhtk-07cd3e",
-      "title": "Resident insights research for FlexFlats project",
-      "description": "BACKGROUND This insights research will form part of a wider project - FlexFlats - which is testing approaches for the collection of flexible plastics (also referred to as plastic bags and wrapping) from residents living in purposebuilt flats. The wider FlexFlats project is Department for Environment, Food and Rural Affairs (DEFRA) funded, and ReLondon led. The Government's collection and packaging reforms represent one of the biggest changes to the UK's waste and recycling sector for c.25 years. Simpler Recycling aims to make it easier for households and businesses to recycle, including making provisions by 31 March 2030 for all local authorities in England to collect plastic bags and wrapping (flexible / flexible plastics) for recycling from all households. The FlexFlats project aims to understand how local authorities can provide an efficient and effective flexibles collection service ",
-      "buyer": "London Waste and Recycling Board operating as ReLondon",
-      "published": "2026-12-15T09:06:27Z",
-      "deadline": "2027-01-08T12:00:00Z",
-      "value": 45833.0,
-      "region": "UK",
-      "tags": [
-        "research"
-      ],
-      "cpv": [
-        "79310000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27558"
     },
     {
       "id": "118348-2026",
@@ -384,25 +443,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/116964-2026"
     },
     {
-      "id": "116802-2026",
-      "ocid": "ocds-h6vhtk-07b794",
-      "title": "Digital development partner and content management system platform implementation",
-      "description": "UK Sport is seeking to appoint a supplier to provide website development services and a headless Software as a Service (SaaS) content management platform. The successful supplier will work with UK Sport to design, develop, implement and support its website and associated digital services, providing a modern, accessible, secure and user-focused solution. The requirement includes the provision and ongoing support of the headless CMS platform, alongside the technical development and associated services required to deliver and maintain the website. Further information on the scope of the requirement, deliverables and evaluation process is provided within the Invitation to Tender document.",
-      "buyer": "THE UNITED KINGDOM SPORTS COUNCIL",
-      "published": "2026-12-09T16:54:06Z",
-      "deadline": "2026-12-17T15:00:00Z",
-      "value": 258333.0,
-      "region": "UK",
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "72413000",
-        "72415000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-26567"
-    },
-    {
       "id": "116793-2026",
       "ocid": "ocds-h6vhtk-07cece",
       "title": "T26-189HCO Feasibility Study for Community Centre Provision",
@@ -422,24 +462,6 @@
         "79315000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/116793-2026"
-    },
-    {
-      "id": "116304-2026",
-      "ocid": "ocds-h6vhtk-07caa7",
-      "title": "Microsoft 365 Multi-Tenant Configuration Platform",
-      "description": "You have been invited to bid for the supply of a Microsoft 365 multi-tenant configuration platform for IDT Services, Telford & Wrekin Council. The platform will support consistent, secure and auditable configuration across multiple school Microsoft 365 tenants from a single portal.",
-      "buyer": "Borough of Telford & Wrekin",
-      "published": "2026-12-08T16:28:25Z",
-      "deadline": "2026-12-18T12:00:00Z",
-      "value": 30000.0,
-      "region": null,
-      "tags": [
-        "web"
-      ],
-      "cpv": [
-        "72212517"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/116304-2026"
     },
     {
       "id": "116111-2026",
@@ -939,7 +961,7 @@
   ],
   "info": {
     "matched_in_latest_sync": 11,
-    "raw_releases_checked": 1675,
+    "raw_releases_checked": 1700,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
