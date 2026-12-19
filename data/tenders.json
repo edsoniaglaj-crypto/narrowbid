@@ -1,7 +1,107 @@
 {
-  "updated_at": "2026-12-18T12:57:25.711657Z",
+  "updated_at": "2026-12-19T12:27:09.333658Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "120626-2026",
+      "ocid": "ocds-h6vhtk-07d74b",
+      "title": "Fisheries, Aquaculture and Coastal Prosperity",
+      "description": "This opportunity is on behalf of Welsh Government and is to deliver bilingual Fisheries, Aquaculture and Coastal Prosperity programme across Wales. The requirement is split into two separate lots. Lot 1 provides proactive sector outreach, business support and investment readiness advice for fisheries, aquaculture and seafood businesses. Lot 2 administers funding for strategic projects and helps coastal organisations and partnerships develop projects that benefit fisheries or aquaculture. Suppliers, including consortia, may bid for one or both lots. Appointed suppliers must coordinate support and referrals. The initial contract term is three years, with up to two annual extensions, subject to funding, satisfactory performance and approval by the Welsh Government. There will be an engagement and discussion opportunity for interested bidders. This event will be held at the Welsh Government ",
+      "buyer": "Llywodraeth Cymru / Welsh Government",
+      "published": "2026-12-18T19:05:52Z",
+      "deadline": "2027-02-15T14:00:00Z",
+      "value": 2500000.0,
+      "region": "UKL",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "77000000",
+        "79300000",
+        "79310000",
+        "79400000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120626-2026"
+    },
+    {
+      "id": "120617-2026",
+      "ocid": "ocds-h6vhtk-07d747",
+      "title": "Marketing Services: Creative, Media and Activations",
+      "description": "Nexus is seeking to appoint experienced marketing service providers to support the planning, development and delivery of marketing campaigns and customer engagement activities across its brands, products and services. The appointed suppliers will work closely with the Nexus Marketing Team to develop a thorough understanding of the organisation, its strategic objectives, customer segments, behaviours, motivations and barriers to engagement. The procurement is divided into three lots: Creative Services, Media Planning and Buying, and Customer Experience and Influencer Management. Suppliers may bid for one, multiple or all three lots.",
+      "buyer": "Tyne and Wear Passenger Transport Executive T/A Nexus",
+      "published": "2026-12-18T17:55:27Z",
+      "deadline": "2027-01-18T12:00:00Z",
+      "value": 1900000.0,
+      "region": "UKC",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120617-2026"
+    },
+    {
+      "id": "120614-2026",
+      "ocid": "ocds-h6vhtk-06d127",
+      "title": "Financial Transactions Data",
+      "description": "The Gambling Commission is seeking to procure access to a large, anonymised dataset of financial transaction data of individuals in Great Britain. The dataset should include recent historic data, as well as regular updates for the period of the contract. Furthermore, the Commission requires the data to be appropriately classified to identify gambling at a high level of accuracy. The scope of this requirement focusses on 3 core elements: (1) Access to a large, anonymised dataset of Great Britain residents’ financial transaction data. The Commission does not want to stipulate a specific size or volume for the dataset; however, it must be large enough to enable granular market tracking analyses to understand ongoing trends. (2) Highly accurate identification and classification of gambling transactions within the dataset. (3) Appropriate technical support and knowledge transfer to enable Gam",
+      "buyer": "Gambling Commission",
+      "published": "2026-12-18T17:48:47Z",
+      "deadline": "2027-02-03T12:00:00Z",
+      "value": 579167.0,
+      "region": "UK",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "72300000",
+        "72330000",
+        "79311400"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120614-2026"
+    },
+    {
+      "id": "120420-2026",
+      "ocid": "ocds-h6vhtk-07d6d4",
+      "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
+      "description": "Calmac has invested in the creation and implementation of a Data Strategy that sets out a planned and co-ordinated response that will enable CFL to transform its approach to data in a sustainable manner, delivering operational benefits, improving performance and creating strategic opportunities, thereby helping the organisation meet its business goals. As part of the Data strategy Technology workstream, CalMac is seeking to appoint a Microsoft Fabric Partner to support the design, implementation and ongoing development of Microsoft Fabric as a replacement for the existing Azure Data Factory (ADF) and Azure SQL Data Warehouse data platform. The implementation of Microsoft Fabric will be delivered as part of the CalMac Data Strategy & Implementation project, running in parallel with the ongoing operational support of the existing data platform. The Microsoft Fabric Partner will require to ",
+      "buyer": "CalMac Ferries Limited",
+      "published": "2026-12-18T14:39:25Z",
+      "deadline": "2027-01-29T12:00:00Z",
+      "value": 1798000.0,
+      "region": "UKM",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72212482",
+        "72222300",
+        "72224100",
+        "72227000",
+        "72263000",
+        "72322000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120420-2026"
+    },
+    {
+      "id": "120335-2026",
+      "ocid": "ocds-h6vhtk-07d69e",
+      "title": "Contract for the Provision of Digital Marketing Tourism & Economic Development Services",
+      "description": "Petersfield Town Council is tendering for an experienced contractor to deliver a digital marketing programme to boost tourism and support economic prosperity in the town. The following marketing objectives have been set for delivery under this contract: • Increasing the awareness of what makes Petersfield a desirable visitor destination, so that local businesses can benefit from the visitor economy. • Increasing footfall from a wider geographic base to help develop economic growth in the town. • Capitalising on local knowledge and understanding the key audience markets in order to develop effective campaigns. • Communicating the town's best features - quality, independent retailers, the market, its history, interesting buildings and open spaces. • Developing quality, regular and consistent marketing communications, to include innovating to maintain reach, using new approaches and applyin",
+      "buyer": "Petersfield Town Council",
+      "published": "2026-12-18T13:14:39Z",
+      "deadline": "2027-01-29T23:59:59Z",
+      "value": null,
+      "region": "UKJ",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79340000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-27971"
+    },
     {
       "id": "120297-2026",
       "ocid": "ocds-h6vhtk-07cd3e",
@@ -960,8 +1060,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 11,
-    "raw_releases_checked": 1700,
+    "matched_in_latest_sync": 13,
+    "raw_releases_checked": 1486,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
