@@ -1,7 +1,207 @@
 {
-  "updated_at": "2026-12-20T12:33:26.879354Z",
+  "updated_at": "2026-12-21T15:42:02.989626Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "120924-2026",
+      "ocid": "ocds-h6vhtk-07d7e3",
+      "title": "Damage and Impact Assessment - East District",
+      "description": "Forestry England require an experienced mammal damage supplier(s) for the provision of mammal damage and impact assessment services in East England Forest District.",
+      "buyer": "Forestry Commission",
+      "published": "2026-12-21T13:45:09Z",
+      "deadline": "2027-01-15T12:00:00Z",
+      "value": 150000.0,
+      "region": null,
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "79311000",
+        "90711000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120924-2026"
+    },
+    {
+      "id": "120817-2026",
+      "ocid": "ocds-h6vhtk-07d7a4",
+      "title": "Creative, Content and Engagement Partner",
+      "description": "The MHRA is looking for a Creative, Content and Engagement Partner.",
+      "buyer": "MHRA",
+      "published": "2026-12-21T11:34:15Z",
+      "deadline": "2027-01-20T12:00:00Z",
+      "value": 1000000.0,
+      "region": "UK",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79342000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120817-2026"
+    },
+    {
+      "id": "120814-2026",
+      "ocid": "ocds-h6vhtk-07cbad",
+      "title": "Design, Print and Postage Garden Waste Permits, Including Associated Software Package",
+      "description": "This contract is for the design, printing, packing and posting of self-adhesive green waste permits as per our specification. The suppliers also needs to integrate with Whitespace our in-cab software supplier and our CMS, when a customer subscribes using our CMS.",
+      "buyer": "Dudley Metropolitan Borough Council",
+      "published": "2026-12-21T11:32:47Z",
+      "deadline": "2027-01-12T13:00:00Z",
+      "value": 84170.0,
+      "region": null,
+      "tags": [
+        "design"
+      ],
+      "cpv": [
+        "79810000",
+        "79823000",
+        "79824000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120814-2026"
+    },
+    {
+      "id": "120786-2026",
+      "ocid": "ocds-h6vhtk-07d796",
+      "title": "Fisheries, Aquaculture and Coastal Prosperity",
+      "description": "This opportunity is on behalf of Welsh Government and is to deliver bilingual Fisheries, Aquaculture and Coastal Prosperity programme across Wales. The requirement is split into two separate lots. Lot 1 provides proactive sector outreach, business support and investment readiness advice for fisheries, aquaculture and seafood businesses. Lot 2 administers funding for strategic projects and helps coastal organisations and partnerships develop projects that benefit fisheries or aquaculture. Suppliers, including consortia, may bid for one or both lots. Appointed suppliers must coordinate support and referrals. The initial contract term is three years, with up to two annual extensions, subject to funding, satisfactory performance and approval by the Welsh Government. There will be an engagement and discussion opportunity for interested bidders. This event will be held at the Welsh Government ",
+      "buyer": "Llywodraeth Cymru / Welsh Government",
+      "published": "2026-12-21T11:01:10Z",
+      "deadline": "2027-02-15T14:00:00Z",
+      "value": 2500000.0,
+      "region": "UKL",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "77000000",
+        "79300000",
+        "79310000",
+        "79400000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120786-2026"
+    },
+    {
+      "id": "120725-2026",
+      "ocid": "ocds-h6vhtk-061262",
+      "title": "Diagnostic and Capital Equipment and Related Accessories and Services",
+      "description": "NHS Supply Chain intends to etablish a National Framework Agreement for the provision of Diagnostic and Capital Equipment and Related Accessories and Services. The requirements have been divided into the following Lots: Lot 1 – Diagnostic Imaging and Radiology Lot 2 – Specialist Imaging Equipment Lot 3 – Decontamination Capital Equipment Lot 4 – Radiotherapy Lot 5 – Endoscopic Imaging Equipment, Reusable Endoscopes and Robotics Lot 6 – Internal Radiation Therapies Lot 7 – Capital Medical Devices The Authority intends to establish an eight (8) year Open Framework. This Tender Notice relates to the award of the first Framework under the Open Framework, which will have a term of three (3) years. The Authority estimates that the total value of purchases under the first three (3) year Framework will be approximately £4,325,783,082 excluding VAT. This value is approximate only and may vary dep",
+      "buyer": "SUPPLY CHAIN COORDINATION LIMITED",
+      "published": "2026-12-21T10:11:28Z",
+      "deadline": "2027-01-07T15:00:00Z",
+      "value": 4325783082.0,
+      "region": "UK",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "31211110",
+        "31500000",
+        "31520000",
+        "31524000",
+        "31682200",
+        "33100000",
+        "33110000",
+        "33111000",
+        "33111100",
+        "33111400",
+        "33111610",
+        "33111650",
+        "33111700",
+        "33111710",
+        "33111720",
+        "33111721",
+        "33111800",
+        "33112000",
+        "33112200",
+        "33112300",
+        "33113000",
+        "33113110",
+        "33115000",
+        "33115100",
+        "33115200",
+        "33120000",
+        "33123220",
+        "33124100",
+        "33124120",
+        "33125000",
+        "33128000",
+        "33150000",
+        "33151000",
+        "33151100",
+        "33151400",
+        "33153000",
+        "33161000",
+        "33162000",
+        "33162100",
+        "33164100",
+        "33166000",
+        "33167000",
+        "33168000",
+        "33168100",
+        "33169100",
+        "33169500",
+        "33172000",
+        "33172200",
+        "33191110",
+        "33192160",
+        "33192210",
+        "33192230",
+        "33192340",
+        "33195000",
+        "33195100",
+        "33195200",
+        "33696000",
+        "33696800",
+        "34911100",
+        "34991000",
+        "35261000",
+        "38341200",
+        "38500000",
+        "38510000",
+        "38511100",
+        "38512200",
+        "38513100",
+        "38514100",
+        "38515000",
+        "38518100",
+        "38519000",
+        "38519200",
+        "38519400",
+        "38519610",
+        "38519660",
+        "38634000",
+        "39714100",
+        "42912000",
+        "42912300",
+        "42924730",
+        "44115710",
+        "45200000",
+        "48180000",
+        "50000000",
+        "51400000",
+        "71541000",
+        "72212180"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120725-2026"
+    },
+    {
+      "id": "120716-2026",
+      "ocid": "ocds-h6vhtk-07d779",
+      "title": "TECs Tender specification for employer-led intelligence and response service",
+      "description": "The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC’s through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link between employer demand, local skills planning and skills delivery. The successful tenderer will act as an employer-facing delivery and intelligence partner for the three regional TECs and our Skills West Midlands and Warwickshire collaboration. The service will capture employer demand, convert that demand into usable intelligence, and route it into planning, brokerage and delivery activity.",
+      "buyer": "BMet College",
+      "published": "2026-12-21T10:03:06Z",
+      "deadline": "2027-01-08T12:00:00Z",
+      "value": 120000.0,
+      "region": "UK",
+      "tags": [
+        "marketing"
+      ],
+      "cpv": [
+        "79342320"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/120716-2026"
+    },
     {
       "id": "120626-2026",
       "ocid": "ocds-h6vhtk-07d74b",
@@ -740,26 +940,6 @@
       "url": "https://www.find-tender.service.gov.uk/Notice/115397-2026"
     },
     {
-      "id": "115343-2026",
-      "ocid": "ocds-h6vhtk-07cbad",
-      "title": "Design, Print and Postage Garden Waste Permits, Including Associated Software Package",
-      "description": "This contract is for the design, printing, packing and posting of self-adhesive green waste permits as per our specification. The suppliers also needs to integrate with Whitespace our in-cab software supplier and our CMS, when a customer subscribes using our CMS.",
-      "buyer": "Dudley Metropolitan Borough Council",
-      "published": "2026-12-04T17:35:05Z",
-      "deadline": "2027-01-05T13:00:00Z",
-      "value": 84170.0,
-      "region": null,
-      "tags": [
-        "design"
-      ],
-      "cpv": [
-        "79810000",
-        "79823000",
-        "79824000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/115343-2026"
-    },
-    {
       "id": "115251-2026",
       "ocid": "ocds-h6vhtk-067830",
       "title": "Commercial Advertising, Sponsorship and Income Generation Delivery Partner",
@@ -1061,7 +1241,7 @@
   ],
   "info": {
     "matched_in_latest_sync": 9,
-    "raw_releases_checked": 903,
+    "raw_releases_checked": 530,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
