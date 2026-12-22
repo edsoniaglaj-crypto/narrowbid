@@ -1,7 +1,45 @@
 {
-  "updated_at": "2026-12-21T15:42:02.989626Z",
+  "updated_at": "2026-12-22T14:17:25.611825Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "121138-2026",
+      "ocid": "ocds-h6vhtk-07d857",
+      "title": "E-ffective Governance Project: BDRIS Citizen Portal Design and Development",
+      "description": "The British Council seeks an experienced software development firm to redesign the BDRIS citizen-facing portal as a secure, independent web application with its own codebase, web address, citizen accounts, and dashboard, separate from the existing BDRIS system. The new portal will enable citizens to create accounts, initiate and save birth and death registration applications, upload required documents, make online payments, submit applications, and track their status. Upon submission, application data will be securely transferred to the existing BDRIS system through a private API for verification, review, and approval by the registrar offices. BDRIS will remain the authoritative system for civil registration records, registration numbers, approvals, and certificates, while the new portal will manage citizen applications and communications. This separation will strengthen system security ",
+      "buyer": "British Council",
+      "published": "2026-12-22T07:31:04Z",
+      "deadline": "2027-01-19T12:00:00Z",
+      "value": 61818.0,
+      "region": null,
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "72212517"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/121138-2026"
+    },
+    {
+      "id": "121096-2026",
+      "ocid": "ocds-h6vhtk-07d840",
+      "title": "RHUL-27076 Cryogen-Free Dilution Refrigerator for Multi-User Research and up to Five Year Partnership for Additional Purchases",
+      "description": "The University is seeking to appoint one (1) organisation to manufacture, deliver and install (including testing and commissioning) a Cryogen-Free Dilution Refrigerator for use by multiple users within the London Low Temperature Laboratory (LLTL) which sits within the University's Department of Physics. The system will support research in quantum technologies and quantum materials at ultra-low temperatures, including quantum devices, super conductivity, and quantum fluids and solids. The system will be a shared platform hosting several experiments simultaneously, for LLTL researchers and their academic, national-laboratory and industrial collaborators. It must provide a reliable, high-performance environment for quantum research, with good experimental space and access, and measurement wiring suited to quantum devices. The University will purchase a fully operational base system now, whi",
+      "buyer": "Royal Holloway and Bedford New College",
+      "published": "2026-12-21T17:00:47Z",
+      "deadline": "2027-01-25T11:00:00Z",
+      "value": 2500000.0,
+      "region": "UKJ25",
+      "tags": [
+        "research"
+      ],
+      "cpv": [
+        "38400000",
+        "38900000",
+        "38970000"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/121096-2026"
+    },
     {
       "id": "120924-2026",
       "ocid": "ocds-h6vhtk-07d7e3",
@@ -1240,8 +1278,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 9,
-    "raw_releases_checked": 530,
+    "matched_in_latest_sync": 8,
+    "raw_releases_checked": 815,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
