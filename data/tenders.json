@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-22T14:17:25.611825Z",
+  "updated_at": "2026-12-23T13:58:53.614693Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
+    {
+      "id": "121610-2026",
+      "ocid": "ocds-h6vhtk-078371",
+      "title": "PRJ_31300 - WCC Heat Network Software",
+      "description": "Westminster City Council (WCC) is looking to procure services for the provision of a unified SAAS Heat Networks software platform covering the full lifecycle of heat network operation of the WCC portfolio. The organisation operates / develops heat networks across multiple schemes and requires a structured, scalable, and auditable approach to Compliance, Performance monitoring, Asset management, Consumer obligations and Financial oversight. The platform must enable the organisation to: • Control and document all work activity across our Heat Networks • Support WCC in meeting Ofgem regulatory requirements • Improve operational performance and asset value • Support WCC in becoming a Data driven decision making operation This notice is to inform the Provider Market that the formal sourcing activity for the provision of a unified SAAS software platform covering the full lifecycle of heat netw",
+      "buyer": "Westminster City Council",
+      "published": "2026-12-22T16:08:36Z",
+      "deadline": "2027-01-21T16:00:00Z",
+      "value": 300000.0,
+      "region": "UK",
+      "tags": [
+        "web"
+      ],
+      "cpv": [
+        "38551000",
+        "48000000",
+        "48100000",
+        "48170000",
+        "48430000",
+        "48444100",
+        "71314000",
+        "71314200",
+        "72212100",
+        "72212170",
+        "72212430"
+      ],
+      "url": "https://www.find-tender.service.gov.uk/Notice/121610-2026"
+    },
     {
       "id": "121138-2026",
       "ocid": "ocds-h6vhtk-07d857",
@@ -1278,8 +1306,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 8,
-    "raw_releases_checked": 815,
+    "matched_in_latest_sync": 9,
+    "raw_releases_checked": 1329,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
