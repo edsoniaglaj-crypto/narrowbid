@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:58:53.614693Z",
+  "updated_at": "2026-12-24T14:02:04.263025Z",
   "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages",
   "tenders": [
     {
@@ -124,27 +124,6 @@
         "79824000"
       ],
       "url": "https://www.find-tender.service.gov.uk/Notice/120814-2026"
-    },
-    {
-      "id": "120786-2026",
-      "ocid": "ocds-h6vhtk-07d796",
-      "title": "Fisheries, Aquaculture and Coastal Prosperity",
-      "description": "This opportunity is on behalf of Welsh Government and is to deliver bilingual Fisheries, Aquaculture and Coastal Prosperity programme across Wales. The requirement is split into two separate lots. Lot 1 provides proactive sector outreach, business support and investment readiness advice for fisheries, aquaculture and seafood businesses. Lot 2 administers funding for strategic projects and helps coastal organisations and partnerships develop projects that benefit fisheries or aquaculture. Suppliers, including consortia, may bid for one or both lots. Appointed suppliers must coordinate support and referrals. The initial contract term is three years, with up to two annual extensions, subject to funding, satisfactory performance and approval by the Welsh Government. There will be an engagement and discussion opportunity for interested bidders. This event will be held at the Welsh Government ",
-      "buyer": "Llywodraeth Cymru / Welsh Government",
-      "published": "2026-12-21T11:01:10Z",
-      "deadline": "2027-02-15T14:00:00Z",
-      "value": 2500000.0,
-      "region": "UKL",
-      "tags": [
-        "research"
-      ],
-      "cpv": [
-        "77000000",
-        "79300000",
-        "79310000",
-        "79400000"
-      ],
-      "url": "https://www.find-tender.service.gov.uk/Notice/120786-2026"
     },
     {
       "id": "120725-2026",
@@ -1306,8 +1285,8 @@
     }
   ],
   "info": {
-    "matched_in_latest_sync": 9,
-    "raw_releases_checked": 1329,
+    "matched_in_latest_sync": 3,
+    "raw_releases_checked": 1447,
     "lookback_days": 3,
     "note": "Only verified official notices; source documents determine eligibility."
   }
